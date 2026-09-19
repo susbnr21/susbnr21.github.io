@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sushil Bhandari — Builds, ships & secures software</title>
-<meta name="description" content="Sushil Bhandari — IT & software professional in Kathmandu. I design, build, ship and secure production software: CLAYBLOCK, Kaya, SubmittalSnap, Garud.">
+<title>Suraj Trivedi</title>
+<meta name="description" content="Suraj Trivedi — IT support and software professional in Calgary, AB. I support, build, ship and secure production systems: Khana AI, CLAYBLOCK, Kaya, SubmittalSnap, Garud.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Sora:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#0E1220;        /* Kathmandu midnight */
+  --ink:#0E1220;        /* midnight */
   --night:#161B2E;      /* raised panels */
   --night-2:#1D2440;    /* hover panels */
   --line:#2A3252;       /* hairlines */
@@ -117,7 +117,7 @@ section{padding:110px 0}
 .sec-head .tag{font-family:'JetBrains Mono',monospace;font-size:.78rem;color:var(--clay)}
 
 /* reveal on scroll */
-.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal{opacity:1;transform:none}
 .reveal.in{opacity:1;transform:none}
 
 /* ---------- projects ---------- */
@@ -130,6 +130,8 @@ section{padding:110px 0}
 .card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;
   background:linear-gradient(90deg,var(--marigold),var(--clay));
   transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
+.card.feature{grid-column:1/-1;border-color:rgba(242,181,68,.35)}
+.card.feature .glyph{background:rgba(242,181,68,.16)}
 .card:hover{transform:translateY(-7px);border-color:#3A4470;background:var(--night-2)}
 .card:hover::before{transform:scaleX(1)}
 .card .glyph{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;margin-bottom:22px;
@@ -218,13 +220,13 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:'JetBrains Mo
 
 <nav>
   <div class="container nav-inner">
-    <a href="#top" class="logo"><span class="tilde">~/</span>sushil</a>
+    <a href="#top" class="logo"><span class="tilde">~/</span>suraj</a>
     <div class="nav-links">
       <a href="#work">work</a>
       <a href="#how">how</a>
       <a href="#experience">experience</a>
       <a href="#about">about</a>
-      <a href="mailto:bhandari.sushil@outlook.com" class="nav-cta">hire me</a>
+      <a href="mailto:trvdi.suraj@gmail.com" class="nav-cta">hire me</a>
     </div>
   </div>
 </nav>
@@ -233,22 +235,23 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:'JetBrains Mo
   <canvas id="blocks" aria-hidden="true"></canvas>
   <div class="hero-fade"></div>
   <div class="container hero-content">
-    <p class="eyebrow"><span class="prompt">~ $</span> whoami <span style="color:var(--mist)">— Kathmandu, Nepal · open to remote &amp; relocation</span></p>
+    <p class="eyebrow"><span class="prompt">~ $</span> whoami <span style="color:var(--mist)">— Calgary, AB, Canada · open to full-time roles</span></p>
     <h1>
-      <span class="word"><span>Sushil</span></span>
-      <span class="word"><span><em>Bhandari</em></span></span>
+      <span class="word"><span>Suraj</span></span>
+      <span class="word"><span><em>Trivedi</em></span></span>
     </h1>
     <p class="hero-sub">I <strong>build</strong>, <strong>ship</strong>, and <strong>secure</strong> software — end to end, often solo.
-      From a puzzle game on the App Store to the IT backbone of an engineering firm,
+      From an AI calorie tracker on the App Store to the entire IT backbone of an engineering firm,
       I take ideas all the way to production.</p>
     <div class="hero-meta">
-      <span class="chip"><b>4</b>&nbsp;production apps shipped</span>
+      <span class="chip"><b>4</b>&nbsp;iOS apps shipped</span>
+      <span class="chip"><b>52</b>&nbsp;devices supported solo</span>
       <span class="chip"><b>5,000+</b>&nbsp;users on one platform</span>
       <span class="chip"><b>Security+</b>&nbsp;certified · M.S. Cybersecurity</span>
     </div>
     <div class="hero-actions">
       <a class="btn btn-solid" href="#work">view my work →</a>
-      <a class="btn btn-ghost" href="mailto:bhandari.sushil@outlook.com">bhandari.sushil@outlook.com</a>
+      <a class="btn btn-ghost" href="mailto:trvdi.suraj@gmail.com">trvdi.suraj@gmail.com</a>
     </div>
   </div>
   <div class="scroll-hint">SCROLL</div>
@@ -256,8 +259,8 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:'JetBrains Mo
 
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>REACT NATIVE <i>//</i> TYPESCRIPT <i>//</i> NODE.JS <i>//</i> SUPABASE <i>//</i> APP STORE RELEASES <i>//</i> MICROSOFT 365 <i>//</i> ENTRA ID <i>//</i> SPF·DKIM·DMARC <i>//</i> IAM <i>//</i> PYTHON <i>//</i> SQL <i>//</i> LLM APIs <i>//</i> WIRESHARK <i>//</i> SNORT IDS <i>//</i>&nbsp;</span>
-    <span>REACT NATIVE <i>//</i> TYPESCRIPT <i>//</i> NODE.JS <i>//</i> SUPABASE <i>//</i> APP STORE RELEASES <i>//</i> MICROSOFT 365 <i>//</i> ENTRA ID <i>//</i> SPF·DKIM·DMARC <i>//</i> IAM <i>//</i> PYTHON <i>//</i> SQL <i>//</i> LLM APIs <i>//</i> WIRESHARK <i>//</i> SNORT IDS <i>//</i>&nbsp;</span>
+    <span>REACT NATIVE <i>//</i> TYPESCRIPT <i>//</i> NODE.JS <i>//</i> SUPABASE <i>//</i> APP STORE RELEASES <i>//</i> MICROSOFT 365 <i>//</i> ENTRA ID <i>//</i> GOOGLE WORKSPACE <i>//</i> SPF·DKIM·DMARC <i>//</i> IAM <i>//</i> PYTHON <i>//</i> SQL <i>//</i> LLM APIs <i>//</i> WIRESHARK <i>//</i> SNORT IDS <i>//</i>&nbsp;</span>
+    <span>REACT NATIVE <i>//</i> TYPESCRIPT <i>//</i> NODE.JS <i>//</i> SUPABASE <i>//</i> APP STORE RELEASES <i>//</i> MICROSOFT 365 <i>//</i> ENTRA ID <i>//</i> GOOGLE WORKSPACE <i>//</i> SPF·DKIM·DMARC <i>//</i> IAM <i>//</i> PYTHON <i>//</i> SQL <i>//</i> LLM APIs <i>//</i> WIRESHARK <i>//</i> SNORT IDS <i>//</i>&nbsp;</span>
   </div>
 </div>
 
@@ -268,6 +271,13 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:'JetBrains Mo
       <h2>Things I've built &amp; launched</h2>
     </div>
     <div class="grid">
+      <article class="card feature reveal">
+        <div class="glyph">🍛</div>
+        <h3>Khana AI</h3>
+        <p class="role">SOLO BUILD · APP STORE · MY FLAGSHIP APP</p>
+        <p>An AI-powered calorie tracker built for South Asian cuisine — the everyday dishes mainstream trackers barely cover. My most complete product: designed, built, and taken through App Store review single-handedly, working through multiple review rejections all the way to launch.</p>
+        <div class="tags"><span>React Native</span><span>Expo</span><span>Supabase</span><span>Claude API</span><span>RevenueCat</span></div>
+      </article>
       <article class="card reveal">
         <div class="glyph">🧱</div>
         <h3>CLAYBLOCK</h3>
@@ -292,8 +302,8 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:'JetBrains Mo
       <article class="card reveal">
         <div class="glyph">🛺</div>
         <h3>Garud App</h3>
-        <p class="role">LEAD DEVELOPER · AGI INFOTECH · 2020–22</p>
-        <p>An on-demand services platform for the Nepali market that grew to 5,000+ users — built and scaled as part of the company I co-founded, alongside CRM systems and client applications.</p>
+        <p class="role">CO-FOUNDER · AGI INFOTECH · 2020–22</p>
+        <p>An on-demand services platform for the Nepali market that grew to 5,000+ users — built and scaled at the company I co-founded, alongside CRM systems and client applications.</p>
         <div class="tags"><span>JavaScript</span><span>Node.js</span><span>SQL</span><span>5,000+ users</span></div>
       </article>
     </div>
@@ -313,7 +323,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:'JetBrains Mo
       </div>
       <div class="pillar reveal">
         <h3><b>›</b>Operate</h3>
-        <p>The entire IT stack of a US engineering firm, run solo: Microsoft 365, Entra ID, Google Workspace, MFA &amp; VPN for 20+ remote users, assets, vendors, and the helpdesk.</p>
+        <p>The entire IT stack of a US engineering firm, run solo: Microsoft 365, Entra ID, Google Workspace, MFA &amp; VPN for 20+ users across 52 devices, assets, vendors, and the helpdesk.</p>
       </div>
       <div class="pillar reveal">
         <h3><b>›</b>Secure</h3>
@@ -332,34 +342,45 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:'JetBrains Mo
     <div class="timeline">
       <div class="tl-item reveal">
         <div class="tl-top">
-          <h3>IT &amp; Operations Specialist <span class="where">· FIF Engineering LLC, Texas</span></h3>
+          <h3>IT Support Specialist <span class="where">· FIF Engineering LLC, Katy, TX</span></h3>
           <span class="when">OCT 2024 — MAY 2026</span>
         </div>
         <ul>
-          <li>Sole IT point of contact for a structural engineering firm — support, provisioning, and access management across Windows, macOS, and mobile.</li>
-          <li>Configured MFA and VPN for 20+ remote users; enforced IAM policies firm-wide.</li>
+          <li>Sole IT point of contact for a 20-person structural engineering firm — support, provisioning, and access management across 52 Windows, macOS, and mobile devices.</li>
+          <li>Administered Microsoft 365, Entra ID, and Google Workspace; ran onboarding and offboarding end to end.</li>
+          <li>Led the company-wide MFA rollout and configured VPN for 20+ remote users; enforced IAM policies firm-wide.</li>
           <li>Fixed company-wide email deliverability with SPF, DKIM, and DMARC DNS hardening.</li>
           <li>Built and deployed the firm's internal field-documentation app, SubmittalSnap.</li>
         </ul>
       </div>
       <div class="tl-item reveal">
         <div class="tl-top">
-          <h3>Co-founder &amp; Engineer <span class="where">· AGI Infotech, Kathmandu</span></h3>
+          <h3>Independent Software Developer <span class="where">· Freelance, Calgary</span></h3>
+          <span class="when">SEP 2021 — PRESENT</span>
+        </div>
+        <ul>
+          <li>Designed, built, and shipped four iOS apps solo — including Khana AI, CLAYBLOCK, and Kaya — from concept through App Store review and post-launch support.</li>
+          <li>Built an AI WhatsApp booking agent for salon clients with Node.js and the Claude API, automating scheduling and client messaging.</li>
+        </ul>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-top">
+          <h3>Teaching Assistant, Business Intelligence <span class="where">· Clark University, MA</span></h3>
+          <span class="when">SEP 2023 — MAY 2024</span>
+        </div>
+        <ul>
+          <li>Taught graduate students database design, SQL, and Tableau, hands-on.</li>
+        </ul>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-top">
+          <h3>Co-founder &amp; Software Systems Developer <span class="where">· AGI Infotech, Kathmandu</span></h3>
           <span class="when">JUN 2020 — DEC 2022</span>
         </div>
         <ul>
           <li>Co-founded a software services company; shipped web and mobile apps for clients.</li>
           <li>Led the Garud App to 5,000+ users; built CRMs with JWT auth and role-based access.</li>
           <li>Bridged non-technical stakeholders and developers — requirements to release.</li>
-        </ul>
-      </div>
-      <div class="tl-item reveal">
-        <div class="tl-top">
-          <h3>Teaching Assistant, Business Intelligence <span class="where">· Clark University, MA</span></h3>
-          <span class="when">2023 — 2024</span>
-        </div>
-        <ul>
-          <li>Taught graduate students database design, SQL, and Tableau, hands-on.</li>
         </ul>
       </div>
     </div>
@@ -379,6 +400,8 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:'JetBrains Mo
         <div class="ln"><span class="o">M.S. Information Technology (Cybersecurity) — Clark University, USA</span></div>
         <div class="ln"><span class="o">B.Sc. (Hons) Computer Science — London Metropolitan University, UK</span></div>
         <div class="ln"><span class="o">CompTIA Security+ · Google Cybersecurity Certificate · TryHackMe SOC path</span></div>
+        <div class="ln"><span class="p">~ $</span> <span class="c">pwd</span></div>
+        <div class="ln"><span class="o">Calgary, AB, Canada</span></div>
         <div class="ln"><span class="p">~ $</span> <span class="c">locale</span></div>
         <div class="ln"><span class="o">EN (fluent) · NE (native) · HI (fluent) · KO (conversational)</span></div>
         <div class="ln"><span class="p">~ $</span> <span class="c">echo</span> <span class="o">$PHILOSOPHY</span></div>
@@ -392,10 +415,9 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:'JetBrains Mo
 <section class="contact" id="contact">
   <div class="container reveal">
     <h2>Let's build something<br>worth <em>shipping</em>.</h2>
-    <p>I'm open to remote roles and international relocation — engineering, IT &amp; security operations, or anything in between that ends with software in users' hands.</p>
+    <p>Based in Calgary and open to full-time roles in IT support, systems administration, and security operations — or anything in between that keeps people and software running.</p>
     <div class="contact-links">
-      <a class="btn btn-solid" href="mailto:bhandari.sushil@outlook.com">email me</a>
-      <a class="btn btn-ghost" href="https://linkedin.com/in/sushilbhandari" target="_blank" rel="noopener">linkedin ↗</a>
+      <a class="btn btn-solid" href="mailto:trvdi.suraj@gmail.com">email me</a>
       <a class="btn btn-ghost" href="https://github.com/susbnr21" target="_blank" rel="noopener">github ↗</a>
     </div>
   </div>
@@ -403,7 +425,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:'JetBrains Mo
 
 <footer>
   <div class="container foot">
-    <span>© 2026 Sushil Bhandari · Kathmandu → everywhere</span>
+    <span>© 2026 Suraj Trivedi · Calgary, AB</span>
     <span>designed &amp; built by me · <a href="#top">back to top ↑</a></span>
   </div>
 </footer>
