@@ -1,232 +1,284 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Suraj Trivedi</title>
-<meta name="description" content="Suraj Trivedi — IT support and software professional in Calgary, AB. I support, build, ship and secure production systems: Khana AI, CLAYBLOCK, Kaya, SubmittalSnap, Garud.">
+<title>Suraj Trivedi | AI agents, apps and IT systems, Calgary</title>
+<meta name="description" content="Suraj Trivedi builds AI agents, ships iOS apps and runs IT systems. Calgary, AB. Work includes a WhatsApp AI booking agent, Khana AI, CLAYBLOCK, Kaya, SubmittalSnap and Garud.">
+<meta name="author" content="Suraj Trivedi">
+<meta name="theme-color" content="#0E1220">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Suraj Trivedi | AI agents, apps and IT systems">
+<meta property="og:description" content="I build AI agents and automations, ship iOS apps and run IT systems, end to end. Based in Calgary, AB.">
+<meta property="og:url" content="https://susbnr21.github.io/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E1220'/%3E%3Crect x='6' y='6' width='9' height='9' rx='2' fill='%23F2B544'/%3E%3Crect x='17' y='6' width='9' height='9' rx='2' fill='%23E0703D'/%3E%3Crect x='6' y='17' width='9' height='9' rx='2' fill='%235AC8B0'/%3E%3Crect x='17' y='17' width='9' height='9' rx='2' fill='%23F2B544' opacity='.35'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Sora:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Suraj Trivedi","url":"https://susbnr21.github.io/","email":"mailto:trvdi.suraj@gmail.com","jobTitle":"Technology Lead and Software Developer","address":{"@type":"PostalAddress","addressLocality":"Calgary","addressRegion":"AB","addressCountry":"CA"},"sameAs":["https://github.com/susbnr21"],"knowsAbout":["AI agents","Workflow automation","React Native","IT systems administration","Cybersecurity"]}
+</script>
 <style>
 :root{
-  --ink:#0E1220;        /* midnight */
-  --night:#161B2E;      /* raised panels */
-  --night-2:#1D2440;    /* hover panels */
-  --line:#2A3252;       /* hairlines */
-  --snow:#F4F2EC;       /* headings */
-  --mist:#A9B0C7;       /* body */
-  --marigold:#F2B544;   /* primary accent — marigold garlands */
-  --clay:#E0703D;       /* secondary accent — clay, the game */
-  --teal:#5AC8B0;       /* tertiary — security/ok states */
+  --ink:#0E1220; --ink-rgb:14,18,32;
+  --night:#161B2E; --night-2:#1D2440; --line:#2A3252;
+  --snow:#F4F2EC; --mist:#A9B0C7;
+  --marigold:#F2B544; --clay:#E0703D; --teal:#5AC8B0;
+  --on-accent:#0E1220;
   --radius:14px;
   --ease:cubic-bezier(.22,.9,.28,1);
 }
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  background:var(--ink);
-  color:var(--mist);
-  font-family:'Sora',sans-serif;
-  font-weight:300;
-  line-height:1.7;
-  overflow-x:hidden;
+[data-theme="light"]{
+  --ink:#F3F0E6; --ink-rgb:243,240,230;
+  --night:#FBF9F2; --night-2:#FFFFFF; --line:#D8D2BF;
+  --snow:#141A2E; --mist:#4A5270;
+  --marigold:#A96C00; --clay:#BF4C1C; --teal:#1B7F6B;
+  --on-accent:#FFFDF6;
 }
-::selection{background:var(--marigold);color:var(--ink)}
-h1,h2,h3{font-family:'Syne',sans-serif;color:var(--snow);line-height:1.05}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--ink);color:var(--mist);font-family:'Sora',sans-serif;font-weight:300;line-height:1.7;overflow-x:hidden;transition:background .3s,color .3s}
+::selection{background:var(--marigold);color:var(--on-accent)}
+h1,h2,h3{font-family:'Syne',sans-serif;color:var(--snow);line-height:1.08}
 a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .mono{font-family:'JetBrains Mono',monospace}
 .container{max-width:1140px;margin:0 auto;padding:0 28px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--marigold);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:var(--marigold);color:var(--on-accent);padding:8px 14px;border-radius:8px}
+.skip:focus{left:12px}
 
-/* ---------- focus visibility ---------- */
-a:focus-visible,button:focus-visible{outline:2px solid var(--marigold);outline-offset:3px;border-radius:4px}
+/* progress */
+#progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--marigold),var(--clay));z-index:60}
 
-/* ---------- nav ---------- */
-nav{
-  position:fixed;top:0;left:0;right:0;z-index:50;
-  backdrop-filter:blur(14px);
-  background:rgba(14,18,32,.72);
-  border-bottom:1px solid rgba(42,50,82,.5);
-  transform:translateY(-100%);
-  animation:navIn .7s var(--ease) .9s forwards;
-}
-@keyframes navIn{to{transform:translateY(0)}}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;height:62px}
-.logo{font-family:'JetBrains Mono',monospace;font-size:.92rem;color:var(--snow);letter-spacing:.02em}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(14px);background:rgba(var(--ink-rgb),.78);border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:62px;gap:16px}
+.logo{font-family:'JetBrains Mono',monospace;font-size:.92rem;color:var(--snow)}
 .logo .tilde{color:var(--marigold)}
-.nav-links{display:flex;gap:30px;font-family:'JetBrains Mono',monospace;font-size:.8rem;letter-spacing:.04em}
-.nav-links a{color:var(--mist);position:relative;padding:4px 0;transition:color .25s}
-.nav-links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--marigold);transition:width .3s var(--ease)}
-.nav-links a:hover{color:var(--snow)}
-.nav-links a:hover::after{width:100%}
-.nav-links a.nav-cta{border:1px solid var(--line);padding:8px 26px;border-radius:99px;color:var(--snow)!important;transition:border-color .25s,background .25s}
-.nav-links a.nav-cta:hover{border-color:var(--marigold);background:rgba(242,181,68,.08)}
-.nav-links a.nav-cta::after{display:none}
+.nav-links{display:flex;align-items:center;gap:26px;font-family:'JetBrains Mono',monospace;font-size:.8rem}
+.nav-links a{color:var(--mist);padding:4px 0;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--snow);border-color:var(--marigold)}
+.nav-tools{display:flex;align-items:center;gap:10px}
+.icon-btn{width:38px;height:38px;border:1px solid var(--line);border-radius:10px;display:grid;place-items:center;color:var(--snow);font-size:1rem}
+.icon-btn:hover{border-color:var(--marigold)}
+.nav-cta{font-family:'JetBrains Mono',monospace;font-size:.8rem;border:1px solid var(--marigold);padding:8px 18px;border-radius:99px;color:var(--snow)}
+.nav-cta:hover{background:var(--marigold);color:var(--on-accent)}
+#menuBtn{display:none}
 
-/* ---------- hero ---------- */
+/* hero */
 header{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden}
 #blocks{position:absolute;inset:0;width:100%;height:100%;z-index:0}
-.hero-fade{position:absolute;inset:0;z-index:1;pointer-events:none;
-  background:radial-gradient(ellipse 90% 70% at 30% 45%, rgba(14,18,32,.18) 0%, rgba(14,18,32,.86) 78%, var(--ink) 100%);}
-.hero-content{position:relative;z-index:2;padding-top:70px}
-.eyebrow{font-family:'JetBrains Mono',monospace;font-size:.85rem;color:var(--teal);
-  opacity:0;animation:rise .8s var(--ease) .15s forwards}
-.eyebrow .prompt{color:var(--marigold)}
-.hero-content h1{
-  font-size:clamp(3rem,9.5vw,7.2rem);font-weight:800;letter-spacing:-.02em;margin:18px 0 8px;
-}
-.hero-content h1 .word{display:inline-block;overflow:hidden;vertical-align:top}
-.hero-content h1 .word span{display:inline-block;transform:translateY(110%);animation:wordIn .9s var(--ease) forwards}
-.hero-content h1 .word:nth-child(1) span{animation-delay:.30s}
-.hero-content h1 .word:nth-child(2) span{animation-delay:.42s}
-.hero-content h1 em{font-style:normal;color:var(--marigold)}
-@keyframes wordIn{to{transform:translateY(0)}}
-.hero-sub{max-width:560px;font-size:1.08rem;opacity:0;animation:rise .8s var(--ease) .75s forwards}
+.hero-fade{position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 90% 70% at 30% 45%,rgba(var(--ink-rgb),.2) 0%,rgba(var(--ink-rgb),.88) 78%,var(--ink) 100%)}
+.hero-content{position:relative;z-index:2;padding-top:80px;padding-bottom:60px}
+.where-line{font-family:'JetBrains Mono',monospace;font-size:.85rem;color:var(--teal)}
+.hero-content h1{font-size:clamp(3rem,9.5vw,7.2rem);font-weight:800;letter-spacing:-.02em;margin:16px 0 6px}
+.builds{font-family:'JetBrains Mono',monospace;font-size:clamp(1rem,2.4vw,1.35rem);color:var(--snow);min-height:2.2em}
+.builds .p{color:var(--marigold)}
+.caret{display:inline-block;width:.55em;height:1.05em;background:var(--marigold);vertical-align:-.15em;animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero-sub{max-width:580px;font-size:1.08rem;margin-top:14px}
 .hero-sub strong{color:var(--snow);font-weight:500}
-.hero-meta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px;opacity:0;animation:rise .8s var(--ease) .95s forwards}
-.chip{font-family:'JetBrains Mono',monospace;font-size:.76rem;border:1px solid var(--line);
-  padding:8px 14px;border-radius:99px;color:var(--mist);background:rgba(22,27,46,.55)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.chip{font-family:'JetBrains Mono',monospace;font-size:.76rem;border:1px solid var(--line);padding:8px 14px;border-radius:99px;background:rgba(var(--ink-rgb),.55)}
 .chip b{color:var(--marigold);font-weight:500}
-.hero-actions{display:flex;gap:16px;margin-top:38px;flex-wrap:wrap;opacity:0;animation:rise .8s var(--ease) 1.1s forwards}
-.btn{font-family:'JetBrains Mono',monospace;font-size:.84rem;padding:13px 26px;border-radius:10px;
-  display:inline-flex;align-items:center;gap:9px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
-.btn-solid{background:var(--marigold);color:var(--ink);font-weight:500}
-.btn-solid:hover{transform:translateY(-3px);box-shadow:0 12px 32px -8px rgba(242,181,68,.45)}
+.hero-actions{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.btn{font-family:'JetBrains Mono',monospace;font-size:.84rem;padding:13px 24px;border-radius:10px;display:inline-flex;align-items:center;gap:9px;transition:transform .2s var(--ease),background .2s,border-color .2s}
+.btn-solid{background:var(--marigold);color:var(--on-accent);font-weight:500}
+.btn-solid:hover{transform:translateY(-2px)}
 .btn-ghost{border:1px solid var(--line);color:var(--snow)}
-.btn-ghost:hover{transform:translateY(-3px);background:var(--night)}
-.scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:2;
-  font-family:'JetBrains Mono',monospace;font-size:.68rem;color:var(--mist);letter-spacing:.2em;
-  opacity:0;animation:rise 1s var(--ease) 1.6s forwards}
-.scroll-hint::after{content:"";display:block;width:1px;height:34px;margin:10px auto 0;
-  background:linear-gradient(var(--marigold),transparent);animation:drip 1.8s ease-in-out infinite}
-@keyframes drip{0%,100%{transform:scaleY(.4);transform-origin:top;opacity:.5}50%{transform:scaleY(1);opacity:1}}
-@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+.btn-ghost:hover{border-color:var(--marigold)}
 
-/* ---------- marquee ---------- */
-.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;
-  padding:16px 0;background:var(--night);position:relative;z-index:2}
-.marquee-track{display:flex;gap:54px;width:max-content;animation:scrollX 36s linear infinite;
-  font-family:'JetBrains Mono',monospace;font-size:.8rem;letter-spacing:.1em;color:var(--mist);white-space:nowrap}
+/* marquee */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:14px 0;background:var(--night);position:relative;z-index:2}
+.marquee-track{display:flex;gap:54px;width:max-content;animation:scrollX 40s linear infinite;font-family:'JetBrains Mono',monospace;font-size:.78rem;white-space:nowrap}
 .marquee-track i{font-style:normal;color:var(--clay)}
 @keyframes scrollX{to{transform:translateX(-50%)}}
 
-/* ---------- sections ---------- */
-section{padding:110px 0}
-.sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:54px}
+/* sections */
+section{padding:100px 0}
+.band{background:var(--night);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{margin-bottom:46px;max-width:720px}
 .sec-head h2{font-size:clamp(1.9rem,4.5vw,3rem);font-weight:700}
-.sec-head .tag{font-family:'JetBrains Mono',monospace;font-size:.78rem;color:var(--clay)}
+.sec-head p{margin-top:12px}
 
-/* reveal on scroll */
-.reveal{opacity:1;transform:none}
-.reveal.in{opacity:1;transform:none}
+/* now */
+.now{padding:54px 0}
+.now-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.now-grid div{padding:24px 26px;border-right:1px solid var(--line);background:var(--night)}
+.now-grid div:last-child{border-right:0}
+.now-grid h3{font-size:1rem;font-family:'JetBrains Mono',monospace;font-weight:500;color:var(--teal);margin-bottom:8px}
+.now-grid p{font-size:.94rem}
+.now-grid strong{color:var(--snow);font-weight:500}
 
-/* ---------- projects ---------- */
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
-.card{
-  background:var(--night);border:1px solid var(--line);border-radius:var(--radius);
-  padding:34px 32px 30px;position:relative;overflow:hidden;
-  transition:transform .35s var(--ease),border-color .35s,background .35s;
-}
-.card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;
-  background:linear-gradient(90deg,var(--marigold),var(--clay));
-  transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
-.card.feature{grid-column:1/-1;border-color:rgba(242,181,68,.35)}
-.card.feature .glyph{background:rgba(242,181,68,.16)}
-.card:hover{transform:translateY(-7px);border-color:#3A4470;background:var(--night-2)}
-.card:hover::before{transform:scaleX(1)}
-.card .glyph{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;margin-bottom:22px;
-  font-size:1.45rem;background:rgba(242,181,68,.1);border:1px solid rgba(242,181,68,.22);
-  transition:transform .4s var(--ease)}
-.card:hover .glyph{transform:rotate(-8deg) scale(1.08)}
-.card h3{font-size:1.45rem;margin-bottom:4px}
-.card .role{font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--clay);letter-spacing:.08em}
-.card p{margin:14px 0 20px;font-size:.95rem}
-.tags{display:flex;flex-wrap:wrap;gap:8px}
-.tags span{font-family:'JetBrains Mono',monospace;font-size:.68rem;color:var(--teal);
-  border:1px solid rgba(90,200,176,.25);padding:4px 10px;border-radius:6px;background:rgba(90,200,176,.06)}
+/* agent demo */
+.agent{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:54px;align-items:start}
+.phone{background:#0A0E1A;border:1px solid #2A3252;border-radius:26px;padding:14px;box-shadow:0 30px 70px -30px rgba(0,0,0,.6)}
+.phone-top{display:flex;align-items:center;gap:12px;padding:8px 10px 14px;border-bottom:1px solid #2A3252}
+.avatar{width:38px;height:38px;border-radius:50%;background:rgba(90,200,176,.16);border:1px solid rgba(90,200,176,.4);display:grid;place-items:center;font-size:1.1rem}
+.phone-top b{display:block;color:#F4F2EC;font-weight:500;font-size:.92rem}
+.phone-top span{font-family:'JetBrains Mono',monospace;font-size:.68rem;color:#5AC8B0}
+.chat{height:330px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;padding:16px 6px 8px}
+.msg{max-width:84%;padding:10px 14px;border-radius:16px;font-size:.88rem;line-height:1.5;animation:pop .35s var(--ease)}
+.msg.c{align-self:flex-end;background:#F2B544;color:#0E1220;border-bottom-right-radius:5px;font-weight:400}
+.msg.a{align-self:flex-start;background:#1D2440;color:#F4F2EC;border-bottom-left-radius:5px}
+.msg.typing{display:flex;gap:5px;padding:14px}
+.msg.typing i{width:6px;height:6px;border-radius:50%;background:#A9B0C7;animation:dot 1s infinite}
+.msg.typing i:nth-child(2){animation-delay:.15s}.msg.typing i:nth-child(3){animation-delay:.3s}
+@keyframes dot{0%,60%,100%{opacity:.3}30%{opacity:1}}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.phone-foot{display:flex;justify-content:space-between;align-items:center;padding:10px 8px 2px;font-family:'JetBrains Mono',monospace;font-size:.68rem;color:#A9B0C7}
+.phone-foot button{color:#F2B544;border:1px solid #2A3252;border-radius:8px;padding:6px 12px}
+.phone-foot button:hover{border-color:#F2B544}
+.steps{list-style:none;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:0 0 26px 56px;opacity:.45;transition:opacity .4s}
+.steps li.on{opacity:1}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:9px;border:1px solid var(--line);display:grid;place-items:center;font-family:'JetBrains Mono',monospace;font-size:.82rem;color:var(--snow);transition:background .4s,border-color .4s,color .4s}
+.steps li.on::before{background:var(--marigold);border-color:var(--marigold);color:var(--on-accent)}
+.steps h3{font-size:1.12rem;margin-bottom:4px}
+.steps p{font-size:.93rem}
+.agent-note{margin-top:8px;font-size:.93rem;border-left:2px solid var(--marigold);padding-left:18px}
 
-/* ---------- pillars ---------- */
-.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-.pillar{border-left:2px solid var(--line);padding:6px 0 6px 26px;transition:border-color .35s}
+/* work */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.filters button{font-family:'JetBrains Mono',monospace;font-size:.78rem;border:1px solid var(--line);padding:8px 16px;border-radius:99px;color:var(--mist)}
+.filters button:hover{color:var(--snow)}
+.filters button[aria-pressed="true"]{background:var(--marigold);border-color:var(--marigold);color:var(--on-accent)}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:22px}
+.card{grid-column:span 2;background:var(--night);border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px 24px;display:flex;flex-direction:column;text-align:left;transition:transform .25s var(--ease),border-color .25s}
+.card.wide{grid-column:span 3}
+.card:hover{transform:translateY(-4px);border-color:var(--marigold)}
+.card.hide{display:none}
+.glyph{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;margin-bottom:18px;font-size:1.35rem;background:rgba(242,181,68,.1);border:1px solid rgba(242,181,68,.25)}
+.card h3{font-size:1.32rem;margin-bottom:6px}
+.role{font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--clay)}
+.card p.desc{margin:12px 0 18px;font-size:.93rem;font-weight:300;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.tags span{font-family:'JetBrains Mono',monospace;font-size:.68rem;color:var(--teal);border:1px solid var(--line);padding:3px 9px;border-radius:6px}
+.more{margin-top:18px;font-family:'JetBrains Mono',monospace;font-size:.76rem;color:var(--marigold)}
+
+/* range */
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.pillar{border-top:2px solid var(--line);padding-top:20px;transition:border-color .3s}
 .pillar:hover{border-color:var(--marigold)}
-.pillar h3{font-size:1.25rem;margin-bottom:10px}
-.pillar h3 b{color:var(--marigold);font-weight:800;margin-right:6px}
-.pillar p{font-size:.93rem}
+.pillar h3{font-size:1.2rem;margin-bottom:10px}
+.pillar p{font-size:.92rem}
 
-/* ---------- experience ---------- */
+/* stack */
+.stack{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1px solid var(--line)}
+.stack div{padding:22px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:190px 1fr;gap:16px;padding-right:28px}
+.stack h3{font-size:1rem}
+.stack p{font-family:'JetBrains Mono',monospace;font-size:.8rem;line-height:1.9}
+
+/* timeline */
 .timeline{position:relative;padding-left:34px}
-.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:1px;
-  background:linear-gradient(var(--marigold),var(--line) 60%)}
-.tl-item{position:relative;padding-bottom:52px}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:1px;background:linear-gradient(var(--marigold),var(--line) 60%)}
+.tl-item{position:relative;padding-bottom:46px}
 .tl-item:last-child{padding-bottom:0}
-.tl-item::before{content:"";position:absolute;left:-33px;top:8px;width:11px;height:11px;border-radius:3px;
-  background:var(--ink);border:2px solid var(--marigold);transform:rotate(45deg);transition:background .3s,transform .3s var(--ease)}
-.tl-item:hover::before{background:var(--marigold);transform:rotate(225deg)}
+.tl-item::before{content:"";position:absolute;left:-33px;top:8px;width:11px;height:11px;border-radius:3px;background:var(--ink);border:2px solid var(--marigold);transform:rotate(45deg)}
+.tl-item.current::before{background:var(--marigold)}
 .tl-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px}
-.tl-item h3{font-size:1.3rem}
-.tl-item .where{color:var(--clay);font-size:.92rem;font-weight:400}
-.tl-item .when{font-family:'JetBrains Mono',monospace;font-size:.74rem;color:var(--mist)}
-.tl-item ul{margin-top:14px;list-style:none}
-.tl-item li{font-size:.94rem;padding-left:20px;position:relative;margin-bottom:8px}
-.tl-item li::before{content:"▸";position:absolute;left:0;color:var(--marigold);font-size:.8rem;top:2px}
+.tl-item h3{font-size:1.25rem}
+.tl-item .where{color:var(--clay);font-size:.92rem;font-weight:400;font-family:'Sora',sans-serif}
+.tl-item .when{font-family:'JetBrains Mono',monospace;font-size:.74rem}
+.tl-item ul{margin-top:12px;list-style:none;max-width:800px}
+.tl-item li{font-size:.94rem;padding-left:20px;position:relative;margin-bottom:7px}
+.tl-item li::before{content:"";position:absolute;left:2px;top:.72em;width:6px;height:6px;border-radius:2px;background:var(--marigold)}
 
-/* ---------- terminal about ---------- */
-.terminal{background:#0A0E1A;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
-  box-shadow:0 24px 60px -24px rgba(0,0,0,.6)}
-.term-bar{display:flex;gap:8px;padding:13px 16px;background:var(--night);border-bottom:1px solid var(--line)}
+/* about */
+.about{display:grid;grid-template-columns:1.25fr 1fr;gap:30px;align-items:start}
+.terminal{background:#0A0E1A;border:1px solid #2A3252;border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 60px -24px rgba(0,0,0,.6)}
+.term-bar{display:flex;align-items:center;gap:8px;padding:13px 16px;background:#161B2E;border-bottom:1px solid #2A3252}
 .term-bar i{width:11px;height:11px;border-radius:50%}
 .term-bar i:nth-child(1){background:#E0703D}.term-bar i:nth-child(2){background:#F2B544}.term-bar i:nth-child(3){background:#5AC8B0}
-.term-body{padding:26px 28px;font-family:'JetBrains Mono',monospace;font-size:.86rem;line-height:2.05}
-.term-body .ln .p{color:var(--marigold)}
-.term-body .ln .c{color:var(--teal)}
-.term-body .ln .o{color:var(--mist)}
-.term-body .cursor{display:inline-block;width:8px;height:15px;background:var(--marigold);
-  vertical-align:middle;animation:blink 1.1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
+.term-bar span{margin-left:8px;font-family:'JetBrains Mono',monospace;font-size:.7rem;color:#A9B0C7}
+.term-body{padding:20px 22px;font-family:'JetBrains Mono',monospace;font-size:.82rem;line-height:1.9;height:360px;overflow-y:auto;color:#A9B0C7}
+.term-body .p{color:#F2B544}.term-body .c{color:#5AC8B0}.term-body .h{color:#F4F2EC}
+.term-line{white-space:pre-wrap;word-break:break-word}
+.term-input{display:flex;gap:8px;align-items:center}
+.term-input input{flex:1;background:none;border:0;color:#F4F2EC;font:inherit;outline:none;caret-color:#F2B544;min-width:0}
+.term-hints{display:flex;flex-wrap:wrap;gap:8px;padding:12px 16px;border-top:1px solid #2A3252;background:#0E1220}
+.term-hints button{font-family:'JetBrains Mono',monospace;font-size:.7rem;color:#A9B0C7;border:1px solid #2A3252;border-radius:6px;padding:4px 10px}
+.term-hints button:hover{color:#F2B544;border-color:#F2B544}
+.facts{display:grid;gap:14px}
+.fact{background:var(--ink);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+.fact h3{font-size:1rem;margin-bottom:6px}
+.fact p{font-size:.9rem}
 
-/* ---------- contact ---------- */
-.contact{text-align:center;padding:130px 0 110px}
-.contact h2{font-size:clamp(2.4rem,7vw,5rem);font-weight:800;letter-spacing:-.02em}
-.contact h2 em{font-style:normal;color:var(--marigold);position:relative;white-space:nowrap}
-.contact h2 em::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:10px;
-  background:rgba(224,112,61,.3);z-index:-1;border-radius:3px}
-.contact p{max-width:520px;margin:22px auto 40px}
-.contact-links{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+/* contact */
+.contact{padding:120px 0 100px}
+.contact h2{font-size:clamp(2.2rem,6.5vw,4.6rem);font-weight:800;letter-spacing:-.02em;max-width:900px}
+.contact p{max-width:560px;margin:22px 0 36px}
+.contact-links{display:flex;gap:14px;flex-wrap:wrap}
 
-/* ---------- footer ---------- */
-footer{border-top:1px solid var(--line);padding:30px 0;font-family:'JetBrains Mono',monospace;font-size:.74rem}
-.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--mist)}
+footer{border-top:1px solid var(--line);padding:28px 0;font-family:'JetBrains Mono',monospace;font-size:.74rem}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .foot a:hover{color:var(--marigold)}
 
-/* ---------- responsive ---------- */
-@media (max-width:860px){
-  .grid,.pillars{grid-template-columns:1fr}
-  .nav-links a:not(.nav-cta){display:none}
-  section{padding:80px 0}
-}
+/* dialog */
+dialog{border:1px solid var(--line);border-radius:18px;background:var(--night);color:var(--mist);padding:0;max-width:640px;width:calc(100% - 32px);margin:auto}
+dialog::backdrop{background:rgba(5,8,16,.7);backdrop-filter:blur(4px)}
+.dlg{padding:34px 34px 30px;position:relative}
+.dlg h3{font-size:1.7rem;margin:6px 0 4px;padding-right:40px}
+.dlg h4{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:.78rem;color:var(--teal);margin:22px 0 8px}
+.dlg ul{list-style:none}
+.dlg li{padding-left:20px;position:relative;margin-bottom:7px;font-size:.94rem}
+.dlg li::before{content:"";position:absolute;left:2px;top:.72em;width:6px;height:6px;border-radius:2px;background:var(--marigold)}
+.dlg p{font-size:.95rem}
+.dlg .x{position:absolute;top:22px;right:22px}
 
-/* ---------- reduced motion ---------- */
+#toast{position:fixed;bottom:26px;left:50%;transform:translate(-50%,30px);opacity:0;background:var(--snow);color:var(--ink);font-family:'JetBrains Mono',monospace;font-size:.8rem;padding:10px 18px;border-radius:10px;transition:.3s var(--ease);z-index:80;pointer-events:none}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:980px){
+  .agent,.about{grid-template-columns:1fr}
+  .phone{max-width:400px}
+  .pillars{grid-template-columns:repeat(2,1fr)}
+  .stack{grid-template-columns:1fr}
+  .card,.card.wide{grid-column:span 3}
+}
+@media (max-width:760px){
+  section{padding:74px 0}
+  #menuBtn{display:grid}
+  .nav-links{position:absolute;top:62px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:0;background:var(--ink);border-bottom:1px solid var(--line);padding:8px 28px 16px;display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 0;width:100%;font-size:.9rem}
+  .nav-cta{display:none}
+  .now-grid{grid-template-columns:1fr}
+  .now-grid div{border-right:0;border-bottom:1px solid var(--line)}
+  .now-grid div:last-child{border-bottom:0}
+  .card,.card.wide{grid-column:1/-1}
+  .pillars{grid-template-columns:1fr}
+  .stack div{grid-template-columns:1fr;gap:6px;padding-right:0}
+  .dlg{padding:28px 22px 24px}
+}
 @media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
   html{scroll-behavior:auto}
-  .reveal{opacity:1;transform:none}
-  .hero-content h1 .word span{transform:none}
-  .eyebrow,.hero-sub,.hero-meta,.hero-actions,.scroll-hint{opacity:1}
-  nav{transform:none}
+  .marquee-track{animation:none}
 }
 </style>
 </head>
 <body>
+<a class="skip" href="#work">Skip to my work</a>
+<div id="progress" aria-hidden="true"></div>
 
-<nav>
+<nav aria-label="Main">
   <div class="container nav-inner">
     <a href="#top" class="logo"><span class="tilde">~/</span>suraj</a>
-    <div class="nav-links">
+    <div class="nav-links" id="navLinks">
+      <a href="#agent">agent</a>
       <a href="#work">work</a>
-      <a href="#how">how</a>
+      <a href="#range">range</a>
       <a href="#experience">experience</a>
       <a href="#about">about</a>
+      <a href="#contact">contact</a>
+    </div>
+    <div class="nav-tools">
+      <button class="icon-btn" id="themeBtn" aria-label="Switch between dark and light theme" title="Switch theme">◐</button>
       <a href="mailto:trvdi.suraj@gmail.com" class="nav-cta">hire me</a>
+      <button class="icon-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">☰</button>
     </div>
   </div>
 </nav>
@@ -235,401 +287,575 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-family:'JetBrains Mo
   <canvas id="blocks" aria-hidden="true"></canvas>
   <div class="hero-fade"></div>
   <div class="container hero-content">
-    <p class="eyebrow"><span class="prompt">~ $</span> whoami <span style="color:var(--mist)">— Calgary, AB, Canada · open to full-time roles</span></p>
-    <h1>
-      <span class="word"><span>Suraj</span></span>
-      <span class="word"><span><em>Trivedi</em></span></span>
-    </h1>
-    <p class="hero-sub">I <strong>build</strong>, <strong>ship</strong>, and <strong>secure</strong> software — end to end, often solo.
-      From an AI calorie tracker on the App Store to the entire IT backbone of an engineering firm,
+    <p class="where-line">Calgary, AB, Canada. Open to full-time roles.</p>
+    <h1>Suraj Trivedi</h1>
+    <p class="builds" aria-label="I build AI agents, iOS apps, IT systems and secure infrastructure"><span class="p">~ $</span> builds <span id="typed">AI agents that book appointments</span><span class="caret" aria-hidden="true"></span></p>
+    <p class="hero-sub">I <strong>build</strong>, <strong>automate</strong>, <strong>run</strong> and <strong>secure</strong> software, end to end and often solo.
+      From an AI agent that books salon appointments over WhatsApp to the whole IT backbone of an engineering firm,
       I take ideas all the way to production.</p>
     <div class="hero-meta">
-      <span class="chip"><b>4</b>&nbsp;iOS apps shipped</span>
-      <span class="chip"><b>52</b>&nbsp;devices supported solo</span>
-      <span class="chip"><b>5,000+</b>&nbsp;users on one platform</span>
-      <span class="chip"><b>Security+</b>&nbsp;certified · M.S. Cybersecurity</span>
+      <span class="chip"><b data-count="4">4</b> iOS apps shipped</span>
+      <span class="chip"><b data-count="52">52</b> devices supported solo</span>
+      <span class="chip"><b data-count="5000" data-suffix="+">5,000+</b> users on one platform</span>
+      <span class="chip"><b>Security+</b> and M.S. Cybersecurity</span>
     </div>
     <div class="hero-actions">
-      <a class="btn btn-solid" href="#work">view my work →</a>
-      <a class="btn btn-ghost" href="mailto:trvdi.suraj@gmail.com">trvdi.suraj@gmail.com</a>
+      <a class="btn btn-solid" href="#agent">Watch the agent work</a>
+      <a class="btn btn-ghost" href="Suraj_Trivedi_Resume.pdf" download>Download résumé</a>
+      <button class="btn btn-ghost" data-copy="trvdi.suraj@gmail.com">Copy email</button>
     </div>
   </div>
-  <div class="scroll-hint">SCROLL</div>
 </header>
 
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>REACT NATIVE <i>//</i> TYPESCRIPT <i>//</i> NODE.JS <i>//</i> SUPABASE <i>//</i> APP STORE RELEASES <i>//</i> MICROSOFT 365 <i>//</i> ENTRA ID <i>//</i> GOOGLE WORKSPACE <i>//</i> SPF·DKIM·DMARC <i>//</i> IAM <i>//</i> PYTHON <i>//</i> SQL <i>//</i> LLM APIs <i>//</i> WIRESHARK <i>//</i> SNORT IDS <i>//</i>&nbsp;</span>
-    <span>REACT NATIVE <i>//</i> TYPESCRIPT <i>//</i> NODE.JS <i>//</i> SUPABASE <i>//</i> APP STORE RELEASES <i>//</i> MICROSOFT 365 <i>//</i> ENTRA ID <i>//</i> GOOGLE WORKSPACE <i>//</i> SPF·DKIM·DMARC <i>//</i> IAM <i>//</i> PYTHON <i>//</i> SQL <i>//</i> LLM APIs <i>//</i> WIRESHARK <i>//</i> SNORT IDS <i>//</i>&nbsp;</span>
+    <span>CLAUDE API <i>//</i> AI AGENTS <i>//</i> NODE.JS <i>//</i> REACT NATIVE <i>//</i> TYPESCRIPT <i>//</i> SUPABASE <i>//</i> APP STORE RELEASES <i>//</i> MICROSOFT 365 <i>//</i> ENTRA ID <i>//</i> GOOGLE WORKSPACE <i>//</i> SPF·DKIM·DMARC <i>//</i> IAM <i>//</i> PYTHON <i>//</i> SQL <i>//</i> WIRESHARK <i>//</i> SNORT IDS <i>//</i>&nbsp;</span>
+    <span>CLAUDE API <i>//</i> AI AGENTS <i>//</i> NODE.JS <i>//</i> REACT NATIVE <i>//</i> TYPESCRIPT <i>//</i> SUPABASE <i>//</i> APP STORE RELEASES <i>//</i> MICROSOFT 365 <i>//</i> ENTRA ID <i>//</i> GOOGLE WORKSPACE <i>//</i> SPF·DKIM·DMARC <i>//</i> IAM <i>//</i> PYTHON <i>//</i> SQL <i>//</i> WIRESHARK <i>//</i> SNORT IDS <i>//</i>&nbsp;</span>
   </div>
 </div>
 
-<section id="work">
+<main>
+<section class="now" aria-label="What I am doing now">
   <div class="container">
-    <div class="sec-head reveal">
-      <span class="tag">01 / shipped</span>
-      <h2>Things I've built &amp; launched</h2>
-    </div>
-    <div class="grid">
-      <article class="card feature reveal">
-        <div class="glyph">🍛</div>
-        <h3>Khana AI</h3>
-        <p class="role">SOLO BUILD · APP STORE · MY FLAGSHIP APP</p>
-        <p>An AI-powered calorie tracker built for South Asian cuisine — the everyday dishes mainstream trackers barely cover. My most complete product: designed, built, and taken through App Store review single-handedly, working through multiple review rejections all the way to launch.</p>
-        <div class="tags"><span>React Native</span><span>Expo</span><span>Supabase</span><span>Claude API</span><span>RevenueCat</span></div>
-      </article>
-      <article class="card reveal">
-        <div class="glyph">🧱</div>
-        <h3>CLAYBLOCK</h3>
-        <p class="role">SOLO BUILD · APP STORE · 2026</p>
-        <p>A mobile block-puzzle game designed, built, and submitted to the Apple App Store single-handedly — gameplay engine, UI, monetization, code signing, and the full release pipeline. The grid you're playing with behind my name? That's its DNA.</p>
-        <div class="tags"><span>React Native</span><span>Expo</span><span>AdMob</span><span>RevenueCat</span></div>
-      </article>
-      <article class="card reveal">
-        <div class="glyph">🌙</div>
-        <h3>Kaya</h3>
-        <p class="role">SOLO BUILD · PRODUCTION · 2025</p>
-        <p>A period-tracking app with cycle predictions, an AI health companion built on the Claude API, 30 in-app health articles, and subscription billing — a complete consumer health product shipped from zero.</p>
-        <div class="tags"><span>React Native</span><span>Supabase</span><span>Claude API</span><span>RevenueCat</span></div>
-      </article>
-      <article class="card reveal">
-        <div class="glyph">📐</div>
-        <h3>SubmittalSnap</h3>
-        <p class="role">INTERNAL TOOL · FIF ENGINEERING · 2025</p>
-        <p>A field-documentation app I built for a structural engineering firm's field engineers — capturing, organizing, and submitting site documentation from the field, distributed through Apple TestFlight.</p>
-        <div class="tags"><span>React Native</span><span>TestFlight</span><span>iOS</span></div>
-      </article>
-      <article class="card reveal">
-        <div class="glyph">🛺</div>
-        <h3>Garud App</h3>
-        <p class="role">CO-FOUNDER · AGI INFOTECH · 2020–22</p>
-        <p>An on-demand services platform for the Nepali market that grew to 5,000+ users — built and scaled at the company I co-founded, alongside CRM systems and client applications.</p>
-        <div class="tags"><span>JavaScript</span><span>Node.js</span><span>SQL</span><span>5,000+ users</span></div>
-      </article>
+    <div class="now-grid">
+      <div><h3>Leading tech at</h3><p><strong>Soar Environmental</strong>, Calgary. First technology hire, building the website, SEO and the company's first AI automations.</p></div>
+      <div><h3>Also at</h3><p><strong>Best Buy Canada</strong> as Senior Apple Advisor, promoted within four months of joining.</p></div>
+      <div><h3>Looking for</h3><p>A full-time role in <strong>AI operations, automation or IT systems</strong> where I can build things people use every day.</p></div>
     </div>
   </div>
 </section>
 
-<section id="how" style="background:var(--night);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+<section id="agent" class="band">
   <div class="container">
-    <div class="sec-head reveal">
-      <span class="tag">02 / range</span>
-      <h2>One person, three jobs</h2>
+    <div class="sec-head">
+      <h2>An AI agent that books the appointment</h2>
+      <p>I built a WhatsApp booking agent for salon clients with Node.js and the Claude API. Customers message the salon as they always have, and the agent handles the conversation from first message to confirmed booking.</p>
+    </div>
+    <div class="agent">
+      <div class="phone" aria-label="Example conversation with the booking agent">
+        <div class="phone-top">
+          <div class="avatar" aria-hidden="true">✂️</div>
+          <div><b>Salon booking agent</b><span>example conversation</span></div>
+        </div>
+        <div class="chat" id="chat" aria-live="polite"></div>
+        <div class="phone-foot"><span>Illustrative, not a real customer</span><button id="replay">Replay</button></div>
+      </div>
+      <div>
+        <ol class="steps" id="steps">
+          <li><h3>A message arrives</h3><p>The customer writes to the salon on WhatsApp. A Node.js service receives the message.</p></li>
+          <li><h3>Claude reads the request</h3><p>The agent works out which service the customer wants and when they want it.</p></li>
+          <li><h3>Times are offered</h3><p>The agent replies in plain language with times the customer can choose from.</p></li>
+          <li><h3>The booking is confirmed</h3><p>The customer picks a time and gets a confirmation in the same chat.</p></li>
+        </ol>
+        <p class="agent-note">The same pattern runs my other automations: a trigger comes in, a model decides what it means, and a clear action goes out, with a person able to step in.</p>
+        <div class="hero-actions" style="margin-top:26px">
+          <button class="btn btn-ghost" data-open="agent">Read the case notes</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="container">
+    <div class="sec-head">
+      <h2>Things I've built and launched</h2>
+      <p>Select any project for the details.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button data-filter="all" aria-pressed="true">All</button>
+      <button data-filter="ai" aria-pressed="false">AI</button>
+      <button data-filter="mobile" aria-pressed="false">Mobile apps</button>
+      <button data-filter="web" aria-pressed="false">Web and systems</button>
+    </div>
+    <div class="grid" id="grid">
+      <button class="card wide" data-cat="ai mobile" data-open="khana">
+        <span class="glyph" aria-hidden="true">🍛</span>
+        <h3>Khana AI</h3>
+        <span class="role">Solo build, on the App Store, my flagship app</span>
+        <p class="desc">An AI-powered calorie tracker built for South Asian cuisine, the everyday dishes mainstream trackers barely cover. Designed, built and taken through App Store review single-handedly.</p>
+        <span class="tags"><span>React Native</span><span>Expo</span><span>Supabase</span><span>Claude API</span><span>RevenueCat</span></span>
+        <span class="more">View details</span>
+      </button>
+      <button class="card wide" data-cat="ai" data-open="agent">
+        <span class="glyph" aria-hidden="true">💬</span>
+        <h3>WhatsApp AI Booking Agent</h3>
+        <span class="role">Freelance, built for salon clients</span>
+        <p class="desc">An AI agent that automates scheduling and client messaging over WhatsApp, taking customers from first message to confirmed appointment.</p>
+        <span class="tags"><span>Node.js</span><span>Claude API</span><span>WhatsApp</span></span>
+        <span class="more">View details</span>
+      </button>
+      <button class="card" data-cat="mobile" data-open="clayblock">
+        <span class="glyph" aria-hidden="true">🧱</span>
+        <h3>CLAYBLOCK</h3>
+        <span class="role">Solo build, App Store, 2026</span>
+        <p class="desc">A mobile block-puzzle game: gameplay engine, UI, monetization and the full release pipeline. The grid behind my name is its DNA.</p>
+        <span class="tags"><span>React Native</span><span>Expo</span><span>AdMob</span></span>
+        <span class="more">View details</span>
+      </button>
+      <button class="card" data-cat="ai mobile" data-open="kaya">
+        <span class="glyph" aria-hidden="true">🌙</span>
+        <h3>Kaya</h3>
+        <span class="role">Solo build, 2025</span>
+        <p class="desc">A period-tracking app with cycle predictions, an AI health companion on the Claude API, 30 in-app articles and subscription billing.</p>
+        <span class="tags"><span>React Native</span><span>Supabase</span><span>Claude API</span></span>
+        <span class="more">View details</span>
+      </button>
+      <button class="card" data-cat="mobile" data-open="submittal">
+        <span class="glyph" aria-hidden="true">📐</span>
+        <h3>SubmittalSnap</h3>
+        <span class="role">Internal tool, FIF Engineering, 2025</span>
+        <p class="desc">A field-documentation app for a structural engineering firm's engineers, distributed through Apple TestFlight.</p>
+        <span class="tags"><span>React Native</span><span>TestFlight</span><span>iOS</span></span>
+        <span class="more">View details</span>
+      </button>
+      <button class="card" data-cat="mobile web" data-open="garud">
+        <span class="glyph" aria-hidden="true">🛺</span>
+        <h3>Garud App</h3>
+        <span class="role">Co-founder, AGI Infotech, 2020 to 2022</span>
+        <p class="desc">An on-demand services platform for the Nepali market that grew to more than 5,000 users.</p>
+        <span class="tags"><span>JavaScript</span><span>Node.js</span><span>SQL</span></span>
+        <span class="more">View details</span>
+      </button>
+      <button class="card" data-cat="web" data-open="meraki">
+        <span class="glyph" aria-hidden="true">🏔️</span>
+        <h3>Meraki Wellness Retreat</h3>
+        <span class="role">Client project, AGI Infotech</span>
+        <p class="desc">A booking system web application for a resort in Nepal.</p>
+        <span class="tags"><span>PHP</span><span>MySQL</span></span>
+        <span class="more">View details</span>
+      </button>
+      <button class="card" data-cat="web ai" data-open="soar">
+        <span class="glyph" aria-hidden="true">🌿</span>
+        <h3>Soar Environmental</h3>
+        <span class="role">Technology lead, in progress, 2026</span>
+        <p class="desc">The website, SEO and first AI automations for a Calgary environmental services company, built from the ground up.</p>
+        <span class="tags"><span>Web</span><span>SEO</span><span>AI automation</span></span>
+        <span class="more">View details</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section id="range" class="band">
+  <div class="container">
+    <div class="sec-head">
+      <h2>One person, four jobs</h2>
+      <p>Most teams split these across four people. I've done each of them in production.</p>
     </div>
     <div class="pillars">
-      <div class="pillar reveal">
-        <h3><b>›</b>Build</h3>
-        <p>Full-stack product development in JavaScript/TypeScript — React, React Native, Node.js, Supabase, REST APIs — taken all the way through App Store review, not just to a repo.</p>
-      </div>
-      <div class="pillar reveal">
-        <h3><b>›</b>Operate</h3>
-        <p>The entire IT stack of a US engineering firm, run solo: Microsoft 365, Entra ID, Google Workspace, MFA &amp; VPN for 20+ users across 52 devices, assets, vendors, and the helpdesk.</p>
-      </div>
-      <div class="pillar reveal">
-        <h3><b>›</b>Secure</h3>
-        <p>Security+ certified with an M.S. in Cybersecurity. SPF/DKIM/DMARC hardening, IAM policy enforcement, endpoint security, and a home lab running pfSense, Snort, and honeypots.</p>
-      </div>
+      <div class="pillar"><h3>Build</h3><p>Full-stack product development in JavaScript and TypeScript: React, React Native, Node.js, Supabase and REST APIs, taken all the way through App Store review.</p></div>
+      <div class="pillar"><h3>Automate</h3><p>AI agents and workflows on the Claude API that connect webhooks, third-party APIs and a model to classify, summarize and act, with a person able to step in.</p></div>
+      <div class="pillar"><h3>Operate</h3><p>The entire IT stack of a US engineering firm, run solo: Microsoft 365, Entra ID, Google Workspace, MFA and VPN for 20+ users across 52 devices.</p></div>
+      <div class="pillar"><h3>Secure</h3><p>Security+ certified with an M.S. in Cybersecurity. SPF, DKIM and DMARC hardening, IAM policy enforcement, and a home lab running pfSense, Snort and honeypots.</p></div>
+    </div>
+    <div class="sec-head" style="margin:70px 0 26px"><h2 style="font-size:clamp(1.5rem,3vw,2rem)">The tools I reach for</h2></div>
+    <div class="stack">
+      <div><h3>AI and automation</h3><p>Claude API, Claude Code, LLM agents, prompts and tool use, webhooks, API integrations</p></div>
+      <div><h3>Apps and web</h3><p>React Native, Expo, React, TypeScript, JavaScript, Node.js, PHP</p></div>
+      <div><h3>Data and backend</h3><p>Supabase, SQL, MySQL, REST APIs, JWT auth, RevenueCat, Tableau</p></div>
+      <div><h3>IT systems</h3><p>Microsoft 365, Entra ID, Google Workspace, MFA, VPN, onboarding and offboarding</p></div>
+      <div><h3>Security</h3><p>IAM, SPF/DKIM/DMARC, endpoint security, Wireshark, Snort IDS, pfSense</p></div>
+      <div><h3>Shipping</h3><p>App Store review, TestFlight, code signing, subscriptions, AdMob</p></div>
     </div>
   </div>
 </section>
 
 <section id="experience">
   <div class="container">
-    <div class="sec-head reveal">
-      <span class="tag">03 / track record</span>
-      <h2>Where I've worked</h2>
-    </div>
+    <div class="sec-head"><h2>Where I've worked</h2></div>
     <div class="timeline">
-      <div class="tl-item reveal">
-        <div class="tl-top">
-          <h3>IT Support Specialist <span class="where">· FIF Engineering LLC, Katy, TX</span></h3>
-          <span class="when">OCT 2024 — MAY 2026</span>
-        </div>
+      <div class="tl-item current">
+        <div class="tl-top"><h3>Senior IT Specialist, Technology Lead <span class="where">Soar Environmental, Calgary</span></h3><span class="when">Nov 2026 to present</span></div>
         <ul>
-          <li>Sole IT point of contact for a 20-person structural engineering firm — support, provisioning, and access management across 52 Windows, macOS, and mobile devices.</li>
-          <li>Administered Microsoft 365, Entra ID, and Google Workspace; ran onboarding and offboarding end to end.</li>
-          <li>Led the company-wide MFA rollout and configured VPN for 20+ remote users; enforced IAM policies firm-wide.</li>
-          <li>Fixed company-wide email deliverability with SPF, DKIM, and DMARC DNS hardening.</li>
+          <li>Recruited as the company's first technology hire, with ownership of all IT, software, AI and automation decisions.</li>
+          <li>Designing and building the company website and SEO strategy from the ground up, presenting progress directly to ownership.</li>
+          <li>Setting up the company's first AI and automation practices by mapping how work is done today and deciding what to automate.</li>
+        </ul>
+      </div>
+      <div class="tl-item current">
+        <div class="tl-top"><h3>Senior Apple Advisor <span class="where">Best Buy Canada, Calgary</span></h3><span class="when">Aug 2026 to present</span></div>
+        <ul>
+          <li>Joined as a Computer Sales Associate and was promoted to a senior role within four months.</li>
+          <li>Explain technology in plain language to customers every day and match them with the right Mac, iPad and accessories.</li>
+        </ul>
+      </div>
+      <div class="tl-item">
+        <div class="tl-top"><h3>IT Support Specialist <span class="where">FIF Engineering LLC, Katy, TX</span></h3><span class="when">Oct 2024 to May 2026</span></div>
+        <ul>
+          <li>Sole IT point of contact for a 20-person structural engineering firm: support, provisioning and access management across 52 Windows, macOS and mobile devices.</li>
+          <li>Administered Microsoft 365, Entra ID and Google Workspace, and ran onboarding and offboarding end to end.</li>
+          <li>Led the company-wide MFA rollout, configured VPN for 20+ remote users and enforced IAM policies firm-wide.</li>
+          <li>Fixed company-wide email deliverability with SPF, DKIM and DMARC DNS hardening.</li>
           <li>Built and deployed the firm's internal field-documentation app, SubmittalSnap.</li>
         </ul>
       </div>
-      <div class="tl-item reveal">
-        <div class="tl-top">
-          <h3>Independent Software Developer <span class="where">· Freelance, Calgary</span></h3>
-          <span class="when">SEP 2021 — PRESENT</span>
-        </div>
+      <div class="tl-item current">
+        <div class="tl-top"><h3>Independent Software Developer <span class="where">Freelance</span></h3><span class="when">Sep 2021 to present</span></div>
         <ul>
-          <li>Designed, built, and shipped four iOS apps solo — including Khana AI, CLAYBLOCK, and Kaya — from concept through App Store review and post-launch support.</li>
+          <li>Designed, built and shipped four iOS apps solo, including Khana AI, CLAYBLOCK and Kaya, from concept through App Store review and post-launch support.</li>
           <li>Built an AI WhatsApp booking agent for salon clients with Node.js and the Claude API, automating scheduling and client messaging.</li>
         </ul>
       </div>
-      <div class="tl-item reveal">
-        <div class="tl-top">
-          <h3>Teaching Assistant, Business Intelligence <span class="where">· Clark University, MA</span></h3>
-          <span class="when">SEP 2023 — MAY 2024</span>
-        </div>
-        <ul>
-          <li>Taught graduate students database design, SQL, and Tableau, hands-on.</li>
-        </ul>
+      <div class="tl-item">
+        <div class="tl-top"><h3>Teaching Assistant, Business Intelligence <span class="where">Clark University, MA</span></h3><span class="when">Sep 2023 to May 2024</span></div>
+        <ul><li>Taught graduate students database design, SQL and Tableau, hands-on.</li></ul>
       </div>
-      <div class="tl-item reveal">
-        <div class="tl-top">
-          <h3>Co-founder &amp; Software Systems Developer <span class="where">· AGI Infotech, Kathmandu</span></h3>
-          <span class="when">JUN 2020 — DEC 2022</span>
-        </div>
+      <div class="tl-item">
+        <div class="tl-top"><h3>Co-founder and Software Systems Developer <span class="where">AGI Infotech, Kathmandu</span></h3><span class="when">Jun 2020 to Dec 2022</span></div>
         <ul>
-          <li>Co-founded a software services company; shipped web and mobile apps for clients.</li>
-          <li>Led the Garud App to 5,000+ users; built CRMs with JWT auth and role-based access.</li>
-          <li>Bridged non-technical stakeholders and developers — requirements to release.</li>
+          <li>Co-founded a software services company and shipped web and mobile apps for clients.</li>
+          <li>Led the Garud App to 5,000+ users and built CRMs with JWT auth and role-based access.</li>
+          <li>Bridged non-technical stakeholders and developers, from requirements to release.</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<section id="about" style="background:var(--night);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+<section id="about" class="band">
   <div class="container">
-    <div class="sec-head reveal">
-      <span class="tag">04 / about</span>
+    <div class="sec-head">
       <h2>The short version</h2>
+      <p>This terminal works. Type a command, or use the buttons underneath.</p>
     </div>
-    <div class="terminal reveal">
-      <div class="term-bar"><i></i><i></i><i></i></div>
-      <div class="term-body">
-        <div class="ln"><span class="p">~ $</span> <span class="c">cat</span> <span class="o">about.txt</span></div>
-        <div class="ln"><span class="o">M.S. Information Technology (Cybersecurity) — Clark University, USA</span></div>
-        <div class="ln"><span class="o">B.Sc. (Hons) Computer Science — London Metropolitan University, UK</span></div>
-        <div class="ln"><span class="o">CompTIA Security+ · Google Cybersecurity Certificate · TryHackMe SOC path</span></div>
-        <div class="ln"><span class="p">~ $</span> <span class="c">pwd</span></div>
-        <div class="ln"><span class="o">Calgary, AB, Canada</span></div>
-        <div class="ln"><span class="p">~ $</span> <span class="c">locale</span></div>
-        <div class="ln"><span class="o">EN (fluent) · NE (native) · HI (fluent) · KO (conversational)</span></div>
-        <div class="ln"><span class="p">~ $</span> <span class="c">echo</span> <span class="o">$PHILOSOPHY</span></div>
-        <div class="ln"><span class="o">"Shipping beats talking. The App Store doesn't accept excuses."</span></div>
-        <div class="ln"><span class="p">~ $</span> <span class="cursor"></span></div>
+    <div class="about">
+      <div class="terminal">
+        <div class="term-bar"><i></i><i></i><i></i><span>suraj@calgary</span></div>
+        <div class="term-body" id="term">
+          <div id="termOut"></div>
+          <label class="term-input"><span class="p">~ $</span><input id="termIn" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command"></label>
+        </div>
+        <div class="term-hints" id="hints">
+          <button>help</button><button>about</button><button>projects</button><button>skills</button><button>contact</button><button>resume</button><button>clear</button>
+        </div>
+      </div>
+      <div class="facts">
+        <div class="fact"><h3>M.S. Information Technology, Cybersecurity</h3><p>Clark University, USA</p></div>
+        <div class="fact"><h3>B.Sc. (Hons) Computer Science</h3><p>London Metropolitan University, UK</p></div>
+        <div class="fact"><h3>Certifications</h3><p>CompTIA Security+, Google Cybersecurity Certificate, TryHackMe SOC path</p></div>
+        <div class="fact"><h3>Languages</h3><p>English (fluent), Nepali (native), Hindi (fluent), Korean (conversational)</p></div>
       </div>
     </div>
   </div>
 </section>
 
 <section class="contact" id="contact">
-  <div class="container reveal">
-    <h2>Let's build something<br>worth <em>shipping</em>.</h2>
-    <p>Based in Calgary and open to full-time roles in IT support, systems administration, and security operations — or anything in between that keeps people and software running.</p>
+  <div class="container">
+    <h2>Let's build something worth shipping.</h2>
+    <p>I'm based in Calgary and open to full-time roles in AI operations, automation and IT systems. I reply to email within a day.</p>
     <div class="contact-links">
-      <a class="btn btn-solid" href="mailto:trvdi.suraj@gmail.com">email me</a>
-      <a class="btn btn-ghost" href="https://github.com/susbnr21" target="_blank" rel="noopener">github ↗</a>
+      <a class="btn btn-solid" href="mailto:trvdi.suraj@gmail.com">Email me</a>
+      <button class="btn btn-ghost" data-copy="trvdi.suraj@gmail.com">Copy email</button>
+      <a class="btn btn-ghost" href="Suraj_Trivedi_Resume.pdf" download>Download résumé</a>
+      <a class="btn btn-ghost" href="https://github.com/susbnr21" target="_blank" rel="noopener">GitHub</a>
     </div>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="container foot">
-    <span>© 2026 Suraj Trivedi · Calgary, AB</span>
-    <span>designed &amp; built by me · <a href="#top">back to top ↑</a></span>
+    <span>© 2026 Suraj Trivedi, Calgary, AB</span>
+    <a href="#top">Back to top</a>
   </div>
 </footer>
 
+<dialog id="dlg" aria-labelledby="dlgTitle"><div class="dlg">
+  <button class="icon-btn x" id="dlgClose" aria-label="Close details">✕</button>
+  <span class="role" id="dlgRole"></span>
+  <h3 id="dlgTitle"></h3>
+  <p id="dlgWhat"></p>
+  <h4>What I did</h4><ul id="dlgDid"></ul>
+  <h4>Built with</h4><div class="tags" id="dlgStack"></div>
+</div></dialog>
+<div id="toast" role="status"></div>
+
 <script>
-/* ================= CLAYBLOCK hero grid =================
-   The signature: a living block grid. Cells glow under the cursor
-   in marigold/clay, and quiet tetromino pieces drift down and lock
-   into the bottom rows — a nod to CLAYBLOCK.
-   Performance: capped DPR, pre-rendered dot grid, localized heat
-   updates, cached landing rows, and pausing when off-screen. */
+/* ---------- theme ---------- */
 (function(){
-  const canvas = document.getElementById('blocks');
-  const ctx = canvas.getContext('2d');
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const dpr = Math.min(window.devicePixelRatio || 1, 1.5); // cap pixel density — huge retina canvases are the main lag source
+  const root=document.documentElement;
+  try{const t=localStorage.getItem('theme'); if(t) root.dataset.theme=t;}catch(e){}
+  window.toggleTheme=function(){
+    const t=root.dataset.theme==='light'?'dark':'light';
+    root.dataset.theme=t;
+    try{localStorage.setItem('theme',t)}catch(e){}
+    return t;
+  };
+  document.getElementById('themeBtn').addEventListener('click',toggleTheme);
+})();
 
-  let W,H,cols,rows,cell,gap;
-  let heat = [];            // cursor heat per cell
-  let hot  = new Set();     // indices of cells with any heat (only these are updated/drawn)
-  let settled = [];         // locked piece cells: 0 | color index
-  let pieces = [];          // falling pieces
-  let dots = null;          // pre-rendered base grid layer
-  const COLORS = ['rgba(242,181,68,', 'rgba(224,112,61,', 'rgba(90,200,176,'];
-  const SHAPES = [
-    [[0,0],[1,0],[0,1],[1,1]],          // O
-    [[0,0],[1,0],[2,0],[3,0]],          // I
-    [[0,0],[0,1],[1,1],[2,1]],          // J
-    [[1,0],[0,1],[1,1],[2,1]],          // T
-    [[1,0],[2,0],[0,1],[1,1]],          // S
-  ];
-  const mouse = {x:-9999,y:-9999};
+/* ---------- project data ---------- */
+const PROJECTS={
+  agent:{title:'WhatsApp AI Booking Agent',role:'Freelance, built for salon clients',
+    what:'An AI agent that handles salon bookings over WhatsApp. Customers message the salon the way they always have, and the agent takes the conversation from first message to confirmed appointment.',
+    did:['Built the Node.js service that receives WhatsApp messages and sends the replies.','Used the Claude API to understand what each customer is asking for and to hold the conversation.','Automated scheduling and client messaging so staff no longer answer every booking by hand.'],
+    stack:['Node.js','Claude API','WhatsApp','Webhooks']},
+  khana:{title:'Khana AI',role:'Solo build, on the App Store',
+    what:'An AI-powered calorie tracker built for South Asian cuisine, covering the everyday dishes that mainstream trackers barely handle. It is my most complete product.',
+    did:['Designed and built the whole app alone, from concept to launch.','Integrated the Claude API for the AI features and RevenueCat for subscriptions.','Worked through multiple App Store review rejections all the way to approval.'],
+    stack:['React Native','Expo','Supabase','Claude API','RevenueCat']},
+  clayblock:{title:'CLAYBLOCK',role:'Solo build, App Store, 2026',
+    what:'A mobile block-puzzle game, designed, built and submitted to the App Store single-handedly.',
+    did:['Wrote the gameplay engine and the UI.','Set up monetization with ads and in-app purchases.','Handled code signing and the full release pipeline.'],
+    stack:['React Native','Expo','AdMob','RevenueCat']},
+  kaya:{title:'Kaya',role:'Solo build, 2025',
+    what:'A period-tracking app: a complete consumer health product built from zero.',
+    did:['Built cycle predictions and tracking.','Added an AI health companion on the Claude API.','Wrote and shipped 30 in-app health articles and set up subscription billing.'],
+    stack:['React Native','Supabase','Claude API','RevenueCat']},
+  submittal:{title:'SubmittalSnap',role:'Internal tool, FIF Engineering, 2025',
+    what:'A field-documentation app for the field engineers of a structural engineering firm.',
+    did:['Built the app for capturing, organizing and submitting site documentation from the field.','Distributed it to the team through Apple TestFlight.','Built it alongside running the firm\'s IT as the sole support person.'],
+    stack:['React Native','TestFlight','iOS']},
+  garud:{title:'Garud App',role:'Co-founder, AGI Infotech, 2020 to 2022',
+    what:'An on-demand services platform for the Nepali market, built and scaled at the company I co-founded.',
+    did:['Led the app to more than 5,000 users.','Built CRM systems with JWT auth and role-based access.','Worked between non-technical stakeholders and developers, from requirements to release.'],
+    stack:['JavaScript','Node.js','SQL']},
+  meraki:{title:'Meraki Wellness Retreat',role:'Client project, AGI Infotech',
+    what:'A booking system web application for Meraki Wellness Retreat, a resort in Nepal.',
+    did:['Developed the booking system as a web application.','Delivered it as a client project at the company I co-founded.'],
+    stack:['PHP','MySQL']},
+  soar:{title:'Soar Environmental',role:'Technology lead, in progress, 2026',
+    what:'Soar is a Calgary environmental services company with no prior tech function. I joined as its first technology hire.',
+    did:['Designing and building the company website and its SEO strategy from the ground up.','Mapping how the team works today and deciding what to automate with AI.','Advising ownership on technology choices and priorities.'],
+    stack:['Web','SEO','AI automation','Claude']}
+};
 
-  function resize(){
-    W = canvas.width  = canvas.offsetWidth  * dpr;
-    H = canvas.height = canvas.offsetHeight * dpr;
-    cell = Math.max(34, Math.min(54, canvas.offsetWidth/26)) * dpr;
-    gap  = 2 * dpr;
-    cols = Math.ceil(W/cell);
-    rows = Math.ceil(H/cell);
-    heat    = new Float32Array(cols*rows);
-    hot     = new Set();
-    settled = new Int8Array(cols*rows);
-    pieces = [];
-    // pre-settle a soft skyline along the bottom
-    for(let c=0;c<cols;c++){
-      const h = Math.random()<.55 ? Math.floor(Math.random()*3) : 0;
-      for(let r=rows-1;r>rows-1-h;r--) settled[r*cols+c] = 1+Math.floor(Math.random()*3);
-    }
-    // pre-render the static dot grid once, instead of 1000+ fillRects per frame
-    dots = document.createElement('canvas');
-    dots.width = W; dots.height = H;
-    const dctx = dots.getContext('2d');
-    dctx.fillStyle = 'rgba(42,50,82,.5)';
-    for(let r=0;r<=rows;r++)for(let c=0;c<=cols;c++)
-      dctx.fillRect(c*cell-1, r*cell-1, 2, 2);
-  }
+/* ---------- dialog ---------- */
+(function(){
+  const dlg=document.getElementById('dlg');
+  window.openProject=function(key){
+    const p=PROJECTS[key]; if(!p) return false;
+    document.getElementById('dlgRole').textContent=p.role;
+    document.getElementById('dlgTitle').textContent=p.title;
+    document.getElementById('dlgWhat').textContent=p.what;
+    const ul=document.getElementById('dlgDid'); ul.replaceChildren();
+    p.did.forEach(t=>{const li=document.createElement('li');li.textContent=t;ul.appendChild(li)});
+    const st=document.getElementById('dlgStack'); st.replaceChildren();
+    p.stack.forEach(t=>{const s=document.createElement('span');s.textContent=t;st.appendChild(s)});
+    if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open','');
+    return true;
+  };
+  document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>openProject(b.dataset.open)));
+  document.getElementById('dlgClose').addEventListener('click',()=>dlg.close());
+  dlg.addEventListener('click',e=>{if(e.target===dlg) dlg.close()});
+})();
 
-  function spawnPiece(){
-    if(pieces.length > 3 || reduced) return;
-    const shape = SHAPES[Math.floor(Math.random()*SHAPES.length)];
-    const w = Math.max(...shape.map(s=>s[0]))+1;
-    pieces.push({
-      shape,
-      col: Math.floor(Math.random()*(cols-w)),
-      y: -3,
-      speed: .010 + Math.random()*.012,
-      color: 1+Math.floor(Math.random()*3),
-      maxRow: -1, // cached landing row; recomputed only when the board changes
-    });
-  }
+/* ---------- filters ---------- */
+(function(){
+  const btns=document.querySelectorAll('.filters button'), cards=document.querySelectorAll('#grid .card');
+  btns.forEach(b=>b.addEventListener('click',()=>{
+    btns.forEach(x=>x.setAttribute('aria-pressed',x===b));
+    const f=b.dataset.filter;
+    cards.forEach(c=>c.classList.toggle('hide',f!=='all' && !c.dataset.cat.split(' ').includes(f)));
+  }));
+})();
 
-  function landRow(p){
-    let row = 0;
-    outer: for(let r=0;r<rows;r++){
-      for(const [sx,sy] of p.shape){
-        const rr = r+sy, cc = p.col+sx;
-        if(rr>=rows || settled[rr*cols+cc]) break outer;
-      }
-      row = r;
-    }
-    return row;
-  }
-  function refreshLandings(){ for(const p of pieces) p.maxRow = landRow(p); }
+/* ---------- copy + toast ---------- */
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),2200)}
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>{
+  const v=b.dataset.copy;
+  (navigator.clipboard?navigator.clipboard.writeText(v):Promise.reject()).then(()=>toast('Email copied'),()=>toast(v));
+}));
 
-  const R = 4.2; // heat radius in cells
-  function step(dt){
-    // grow heat only in a small window around the cursor…
-    const mc = mouse.x/cell, mr = mouse.y/cell;
-    if(mc>-R && mr>-R && mc<cols+R && mr<rows+R){
-      const c0=Math.max(0,Math.floor(mc-R)), c1=Math.min(cols-1,Math.ceil(mc+R));
-      const r0=Math.max(0,Math.floor(mr-R)), r1=Math.min(rows-1,Math.ceil(mr+R));
-      for(let r=r0;r<=r1;r++)for(let c=c0;c<=c1;c++){
-        const dx=c+.5-mc, dy=r+.5-mr;
-        const target = Math.max(0, 1 - Math.sqrt(dx*dx+dy*dy)/R);
-        if(target>0.01){
-          const i=r*cols+c;
-          if(target>heat[i]) heat[i]+=(target-heat[i])*.25;
-          hot.add(i);
-        }
-      }
-    }
-    // …and decay only cells that are actually hot
-    for(const i of hot){
-      heat[i]*=.955;
-      if(heat[i]<.02){heat[i]=0;hot.delete(i)}
-    }
-    // falling pieces
-    for(let i=pieces.length-1;i>=0;i--){
-      const p = pieces[i];
-      if(p.maxRow<0) p.maxRow = landRow(p);
-      p.y += p.speed*dt;
-      if(p.y >= p.maxRow){
-        for(const [sx,sy] of p.shape){
-          const rr = p.maxRow+sy, cc = p.col+sx;
-          if(rr>=0 && rr<rows && cc<cols) settled[rr*cols+cc] = p.color;
-        }
-        pieces.splice(i,1);
-        let tall=false;
-        for(let c=0;c<cols;c++){let h=0;for(let r=0;r<rows;r++)if(settled[r*cols+c]){h=rows-r;break}if(h>5)tall=true}
-        if(tall){ for(let r=0;r<rows;r++)for(let c=0;c<cols;c++)
-          if(settled[r*cols+c] && Math.random()<.5) settled[r*cols+c]=0; }
-        refreshLandings();
-      }
-    }
-    if(Math.random()<.006) spawnPiece();
-  }
-
-  function draw(){
-    ctx.clearRect(0,0,W,H);
-    ctx.drawImage(dots,0,0);                       // one call instead of ~1200
-    for(let r=0;r<rows;r++){                       // settled blocks
-      const base=r*cols;
-      for(let c=0;c<cols;c++){
-        const v = settled[base+c];
-        if(v) drawCell(c,r, COLORS[v-1]+'0.16)', COLORS[v-1]+'0.35)');
-      }
-    }
-    for(const p of pieces){                        // falling pieces
-      const yy = Math.min(p.y, p.maxRow);
-      for(const [sx,sy] of p.shape)
-        drawCell(p.col+sx, yy+sy, COLORS[p.color-1]+'0.22)', COLORS[p.color-1]+'0.5)');
-    }
-    for(const i of hot){                           // cursor glow — hot cells only
-      const h = heat[i];
-      const warm = h>.6 ? 'rgba(224,112,61,' : 'rgba(242,181,68,';
-      drawCell(i%cols, (i/cols)|0, warm+(h*.45)+')', warm+(h*.92)+')');
-    }
-  }
-  function drawCell(c,r,fill,stroke){
-    const x=c*cell+gap, y=r*cell+gap, s=cell-gap*2, rad=5*dpr;
-    ctx.beginPath();
-    ctx.roundRect(x,y,s,s,rad);
-    ctx.fillStyle=fill; ctx.fill();
-    ctx.strokeStyle=stroke; ctx.lineWidth=dpr; ctx.stroke();
-  }
-
-  let last=performance.now(), running=false, raf=0;
-  function loop(now){
-    if(!running) return;
-    const dt = Math.min(50, now-last); last=now;
-    step(dt); draw();
-    raf = requestAnimationFrame(loop);
-  }
-  function setRunning(on){
-    if(on===running) return;
-    running = on;
-    if(on){ last=performance.now(); raf=requestAnimationFrame(loop); }
-    else cancelAnimationFrame(raf);
-  }
-
-  let resizeT;
-  window.addEventListener('resize', ()=>{clearTimeout(resizeT); resizeT=setTimeout(resize,150)});
-  window.addEventListener('pointermove', e=>{
-    const rect = canvas.getBoundingClientRect();
-    mouse.x = (e.clientX-rect.left)*dpr;
-    mouse.y = (e.clientY-rect.top)*dpr;
-  }, {passive:true});
-  window.addEventListener('pointerleave', ()=>{mouse.x=-9999;mouse.y=-9999});
-
-  resize();
-  if(reduced){ draw(); }
-  else {
-    spawnPiece();
-    // animate only while the hero is actually on screen
-    new IntersectionObserver(([e])=>setRunning(e.isIntersecting),{threshold:0})
-      .observe(canvas);
-    document.addEventListener('visibilitychange',()=>{ if(document.hidden) setRunning(false);
-      else if(canvas.getBoundingClientRect().bottom>0) setRunning(true); });
+/* ---------- nav: menu, progress, active link ---------- */
+(function(){
+  const menu=document.getElementById('menuBtn'), links=document.getElementById('navLinks');
+  menu.addEventListener('click',()=>{const o=links.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+  links.addEventListener('click',e=>{if(e.target.tagName==='A'){links.classList.remove('open');menu.setAttribute('aria-expanded',false)}});
+  const bar=document.getElementById('progress');
+  addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+  const map={}; links.querySelectorAll('a').forEach(a=>map[a.getAttribute('href').slice(1)]=a);
+  if('IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){Object.values(map).forEach(a=>a.classList.remove('active'));map[e.target.id]&&map[e.target.id].classList.add('active')}}),{rootMargin:'-45% 0px -50% 0px'});
+    Object.keys(map).forEach(id=>{const s=document.getElementById(id);s&&io.observe(s)});
   }
 })();
 
-/* ================= scroll reveals ================= */
+const REDUCED=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- typed line + counters ---------- */
 (function(){
-  const io = new IntersectionObserver(entries=>{
-    entries.forEach((e,i)=>{
-      if(e.isIntersecting){
-        e.target.style.transitionDelay = (e.target.dataset.d || (i%4)*90)+'ms';
-        e.target.classList.add('in');
-        io.unobserve(e.target);
+  const el=document.getElementById('typed');
+  const lines=['AI agents that book appointments','iOS apps that pass App Store review','IT systems for a whole company','security that holds up'];
+  if(!REDUCED){
+    let i=0,n=lines[0].length,dir=-1,wait=60;
+    setInterval(()=>{
+      if(wait>0){wait--;return}
+      n+=dir; el.textContent=lines[i].slice(0,n);
+      if(n===0){dir=1;i=(i+1)%lines.length}
+      else if(n===lines[i].length){dir=-1;wait=55}
+    },38);
+  }
+  document.querySelectorAll('[data-count]').forEach(b=>{
+    const end=+b.dataset.count, suf=b.dataset.suffix||'';
+    if(REDUCED){return}
+    const t0=performance.now()+500, dur=1300;
+    b.textContent='0'+suf;
+    (function tick(now){
+      const k=Math.max(0,Math.min(1,(now-t0)/dur)), e=1-Math.pow(1-k,3);
+      b.textContent=Math.round(end*e).toLocaleString('en-CA')+suf;
+      if(k<1) requestAnimationFrame(tick);
+    })(performance.now());
+  });
+})();
+
+/* ---------- agent chat demo ---------- */
+(function(){
+  const chat=document.getElementById('chat'), steps=[...document.querySelectorAll('#steps li')];
+  const script=[
+    {who:'c',text:'Hi! Do you have anything for a haircut tomorrow afternoon?',step:0},
+    {who:'a',text:'Hi! Yes, tomorrow afternoon I have 2:30 or 4:00. Which works better for you?',step:2,think:1},
+    {who:'c',text:'4 works',step:2},
+    {who:'a',text:"Done. You're booked for a haircut tomorrow at 4:00 PM. See you then!",step:3}
+  ];
+  let run=0;
+  const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+  function bubble(who,text){const d=document.createElement('div');d.className='msg '+who;d.textContent=text;chat.appendChild(d);return d}
+  function light(n){steps.forEach((s,i)=>s.classList.toggle('on',i<=n))}
+  async function play(){
+    const id=++run; chat.replaceChildren(); light(-1);
+    if(REDUCED){script.forEach(m=>bubble(m.who,m.text));light(3);return}
+    await sleep(500);
+    for(const m of script){
+      if(id!==run) return;
+      if(m.who==='a'){
+        if(m.think!==undefined) light(m.think);
+        const t=document.createElement('div');t.className='msg a typing';t.innerHTML='<i></i><i></i><i></i>';chat.appendChild(t);
+        await sleep(1300); if(id!==run) return; t.remove();
       }
-    });
-  },{threshold:.12, rootMargin:'0px 0px -40px 0px'});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+      bubble(m.who,m.text); light(m.step);
+      await sleep(m.who==='c'?1100:1500);
+    }
+  }
+  document.getElementById('replay').addEventListener('click',play);
+  if('IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){play();io.disconnect()}},{threshold:.35});
+    io.observe(chat);
+  } else play();
+})();
+
+/* ---------- terminal ---------- */
+(function(){
+  const out=document.getElementById('termOut'), input=document.getElementById('termIn'), body=document.getElementById('term');
+  const hist=[]; let hi=0;
+  function line(text,cls){const d=document.createElement('div');d.className='term-line'+(cls?' '+cls:'');d.textContent=text;out.appendChild(d)}
+  function echo(cmd){const d=document.createElement('div');d.className='term-line';const p=document.createElement('span');p.className='p';p.textContent='~ $ ';const c=document.createElement('span');c.className='c';c.textContent=cmd;d.append(p,c);out.appendChild(d)}
+  const CMDS={
+    help(){['Commands you can run:','  about       who I am','  projects    what I have built','  open <name> project details, e.g. open khana','  skills      tools I use','  experience  where I have worked','  contact     how to reach me','  resume      download my résumé','  theme       switch dark and light','  clear       clear the screen'].forEach(l=>line(l))},
+    about(){line('Suraj Trivedi, Calgary, AB, Canada','h');line('I build AI agents, ship iOS apps and run IT systems, often solo.');line('M.S. Information Technology (Cybersecurity), Clark University');line('B.Sc. (Hons) Computer Science, London Metropolitan University');line('CompTIA Security+, Google Cybersecurity Certificate')},
+    whoami(){CMDS.about()},
+    projects(){Object.keys(PROJECTS).forEach(k=>line('  '+k.padEnd(11)+PROJECTS[k].title));line('Type "open <name>" for details.')},
+    ls(){CMDS.projects()},
+    skills(){line('ai        Claude API, Claude Code, LLM agents, webhooks');line('apps      React Native, Expo, TypeScript, Node.js, Supabase');line('it        Microsoft 365, Entra ID, Google Workspace, MFA, VPN');line('security  IAM, SPF/DKIM/DMARC, Wireshark, Snort, pfSense')},
+    experience(){line('2026 to now   Soar Environmental, Technology Lead');line('2026 to now   Best Buy Canada, Senior Apple Advisor');line('2024 to 2026  FIF Engineering, IT Support Specialist');line('2021 to now   Independent Software Developer');line('2023 to 2024  Clark University, Teaching Assistant');line('2020 to 2022  AGI Infotech, Co-founder')},
+    contact(){line('email   trvdi.suraj@gmail.com','h');line('github  github.com/susbnr21');line('I reply within a day.')},
+    resume(){line('Downloading Suraj_Trivedi_Resume.pdf');const a=document.createElement('a');a.href='Suraj_Trivedi_Resume.pdf';a.download='';a.click()},
+    theme(){line('Theme set to '+toggleTheme()+'.')},
+    pwd(){line('Calgary, AB, Canada')},
+    locale(){line('EN (fluent), NE (native), HI (fluent), KO (conversational)')},
+    clear(){out.replaceChildren()}
+  };
+  function exec(raw){
+    const cmd=raw.trim(); if(!cmd) return;
+    echo(cmd); hist.push(cmd); hi=hist.length;
+    const [name,...rest]=cmd.toLowerCase().split(/\s+/);
+    if(name==='open'){ if(!openProject(rest[0])) line('No project called "'+(rest[0]||'')+'". Run "projects" to see the names.'); else line('Opened '+PROJECTS[rest[0]].title+'.'); }
+    else if(name==='sudo'){line('Permission granted. Opening your email app.');location.href='mailto:trvdi.suraj@gmail.com?subject=Let%27s%20talk'}
+    else if(name==='echo'&&rest[0]==='$philosophy'){line('"Shipping beats talking. The App Store doesn\'t accept excuses."','h')}
+    else if(CMDS[name]) CMDS[name]();
+    else line('Command not found: '+name+'. Run "help" to see what works.');
+    body.scrollTop=body.scrollHeight;
+  }
+  input.addEventListener('keydown',e=>{
+    if(e.key==='Enter'){e.preventDefault();const v=input.value;input.value='';exec(v)}
+    else if(e.key==='ArrowUp'){if(hi>0){hi--;input.value=hist[hi]}e.preventDefault()}
+    else if(e.key==='ArrowDown'){if(hi<hist.length-1){hi++;input.value=hist[hi]}else{hi=hist.length;input.value=''}}
+  });
+  document.getElementById('hints').addEventListener('click',e=>{if(e.target.tagName==='BUTTON') exec(e.target.textContent)});
+  echo('about'); CMDS.about(); line(''); line('Run "help" for more, or try "sudo hire-suraj".');
+})();
+
+/* ================= CLAYBLOCK hero grid =================
+   A living block grid. Cells glow under the cursor and quiet
+   tetromino pieces drift down and lock into the bottom rows. */
+(function(){
+  const canvas=document.getElementById('blocks'), ctx=canvas.getContext('2d');
+  const dpr=Math.min(window.devicePixelRatio||1,1.5);
+  let W,H,cols,rows,cell,gap,heat=[],hot=new Set(),settled=[],pieces=[],dots=null;
+  const COLORS=['rgba(242,181,68,','rgba(224,112,61,','rgba(90,200,176,'];
+  const SHAPES=[[[0,0],[1,0],[0,1],[1,1]],[[0,0],[1,0],[2,0],[3,0]],[[0,0],[0,1],[1,1],[2,1]],[[1,0],[0,1],[1,1],[2,1]],[[1,0],[2,0],[0,1],[1,1]]];
+  const mouse={x:-9999,y:-9999};
+  function resize(){
+    W=canvas.width=canvas.offsetWidth*dpr; H=canvas.height=canvas.offsetHeight*dpr;
+    cell=Math.max(34,Math.min(54,canvas.offsetWidth/26))*dpr; gap=2*dpr;
+    cols=Math.ceil(W/cell); rows=Math.ceil(H/cell);
+    heat=new Float32Array(cols*rows); hot=new Set(); settled=new Int8Array(cols*rows); pieces=[];
+    for(let c=0;c<cols;c++){const h=Math.random()<.55?Math.floor(Math.random()*3):0;for(let r=rows-1;r>rows-1-h;r--)settled[r*cols+c]=1+Math.floor(Math.random()*3)}
+    dots=document.createElement('canvas'); dots.width=W; dots.height=H;
+    const d=dots.getContext('2d'); d.fillStyle='rgba(110,120,160,.4)';
+    for(let r=0;r<=rows;r++)for(let c=0;c<=cols;c++)d.fillRect(c*cell-1,r*cell-1,2,2);
+  }
+  function spawn(){
+    if(pieces.length>3||REDUCED) return;
+    const shape=SHAPES[Math.floor(Math.random()*SHAPES.length)], w=Math.max(...shape.map(s=>s[0]))+1;
+    pieces.push({shape,col:Math.floor(Math.random()*(cols-w)),y:-3,speed:.010+Math.random()*.012,color:1+Math.floor(Math.random()*3),maxRow:-1});
+  }
+  function landRow(p){
+    let row=0;
+    outer:for(let r=0;r<rows;r++){for(const [sx,sy] of p.shape){const rr=r+sy,cc=p.col+sx;if(rr>=rows||settled[rr*cols+cc])break outer}row=r}
+    return row;
+  }
+  const R=4.2;
+  function step(dt){
+    const mc=mouse.x/cell, mr=mouse.y/cell;
+    if(mc>-R&&mr>-R&&mc<cols+R&&mr<rows+R){
+      const c0=Math.max(0,Math.floor(mc-R)),c1=Math.min(cols-1,Math.ceil(mc+R)),r0=Math.max(0,Math.floor(mr-R)),r1=Math.min(rows-1,Math.ceil(mr+R));
+      for(let r=r0;r<=r1;r++)for(let c=c0;c<=c1;c++){
+        const dx=c+.5-mc,dy=r+.5-mr,target=Math.max(0,1-Math.sqrt(dx*dx+dy*dy)/R);
+        if(target>.01){const i=r*cols+c;if(target>heat[i])heat[i]+=(target-heat[i])*.25;hot.add(i)}
+      }
+    }
+    for(const i of hot){heat[i]*=.955;if(heat[i]<.02){heat[i]=0;hot.delete(i)}}
+    for(let i=pieces.length-1;i>=0;i--){
+      const p=pieces[i]; if(p.maxRow<0)p.maxRow=landRow(p);
+      p.y+=p.speed*dt;
+      if(p.y>=p.maxRow){
+        for(const [sx,sy] of p.shape){const rr=p.maxRow+sy,cc=p.col+sx;if(rr>=0&&rr<rows&&cc<cols)settled[rr*cols+cc]=p.color}
+        pieces.splice(i,1);
+        let tall=false;
+        for(let c=0;c<cols;c++){let h=0;for(let r=0;r<rows;r++)if(settled[r*cols+c]){h=rows-r;break}if(h>5)tall=true}
+        if(tall)for(let k=0;k<settled.length;k++)if(settled[k]&&Math.random()<.5)settled[k]=0;
+        for(const q of pieces)q.maxRow=landRow(q);
+      }
+    }
+    if(Math.random()<.006)spawn();
+  }
+  function drawCell(c,r,fill,stroke){
+    const x=c*cell+gap,y=r*cell+gap,s=cell-gap*2;
+    ctx.beginPath();
+    if(ctx.roundRect)ctx.roundRect(x,y,s,s,5*dpr);else ctx.rect(x,y,s,s);
+    ctx.fillStyle=fill;ctx.fill();ctx.strokeStyle=stroke;ctx.lineWidth=dpr;ctx.stroke();
+  }
+  function draw(){
+    ctx.clearRect(0,0,W,H); ctx.drawImage(dots,0,0);
+    for(let r=0;r<rows;r++){const base=r*cols;for(let c=0;c<cols;c++){const v=settled[base+c];if(v)drawCell(c,r,COLORS[v-1]+'0.16)',COLORS[v-1]+'0.38)')}}
+    for(const p of pieces){const yy=Math.min(p.y,p.maxRow);for(const [sx,sy] of p.shape)drawCell(p.col+sx,yy+sy,COLORS[p.color-1]+'0.22)',COLORS[p.color-1]+'0.5)')}
+    for(const i of hot){const h=heat[i],warm=h>.6?'rgba(224,112,61,':'rgba(242,181,68,';drawCell(i%cols,(i/cols)|0,warm+(h*.45)+')',warm+(h*.92)+')')}
+  }
+  let last=performance.now(),running=false,raf=0;
+  function loop(now){if(!running)return;const dt=Math.min(50,now-last);last=now;step(dt);draw();raf=requestAnimationFrame(loop)}
+  function setRunning(on){if(on===running)return;running=on;if(on){last=performance.now();raf=requestAnimationFrame(loop)}else cancelAnimationFrame(raf)}
+  let rt; addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{resize();if(REDUCED)draw()},150)});
+  addEventListener('pointermove',e=>{const b=canvas.getBoundingClientRect();mouse.x=(e.clientX-b.left)*dpr;mouse.y=(e.clientY-b.top)*dpr},{passive:true});
+  document.addEventListener('pointerleave',()=>{mouse.x=-9999;mouse.y=-9999});
+  resize();
+  if(REDUCED||!('IntersectionObserver' in window)){draw()}
+  else{
+    spawn();
+    new IntersectionObserver(([e])=>setRunning(e.isIntersecting),{threshold:0}).observe(canvas);
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)setRunning(false);else if(canvas.getBoundingClientRect().bottom>0)setRunning(true)});
+  }
 })();
 </script>
 </body>
