@@ -369,7 +369,7 @@ dialog::backdrop{background:rgba(5,8,16,.7);backdrop-filter:blur(4px)}
       <button data-filter="web" aria-pressed="false">Web and systems</button>
     </div>
     <div class="grid" id="grid">
-      <button class="card wide" data-cat="ai mobile" data-open="khana">
+      <button class="card" data-cat="ai mobile" data-open="khana">
         <span class="glyph" aria-hidden="true">🍛</span>
         <h3>Khana AI</h3>
         <span class="role">Solo build, on the App Store, my flagship app</span>
@@ -377,12 +377,20 @@ dialog::backdrop{background:rgba(5,8,16,.7);backdrop-filter:blur(4px)}
         <span class="tags"><span>React Native</span><span>Expo</span><span>Supabase</span><span>Claude API</span><span>RevenueCat</span></span>
         <span class="more">View details</span>
       </button>
-      <button class="card wide" data-cat="ai" data-open="agent">
+      <button class="card" data-cat="ai" data-open="agent">
         <span class="glyph" aria-hidden="true">💬</span>
         <h3>WhatsApp AI Booking Agent</h3>
         <span class="role">Freelance, built for salon clients</span>
         <p class="desc">An AI agent that automates scheduling and client messaging over WhatsApp, taking customers from first message to confirmed appointment.</p>
         <span class="tags"><span>Node.js</span><span>Claude API</span><span>WhatsApp</span></span>
+        <span class="more">View details</span>
+      </button>
+      <button class="card" data-cat="ai" data-open="tradesops">
+        <span class="glyph" aria-hidden="true">🛠️</span>
+        <h3>Trades Ops Agent</h3>
+        <span class="role">Independent build, in progress, 2026</span>
+        <p class="desc">An AI operations system for small trades contractors, starting with lead intake. I'm building it alongside a red-team harness that attacks the agent to find what gets through.</p>
+        <span class="tags"><span>Claude</span><span>Claude Code</span><span>AI agents</span><span>Red teaming</span></span>
         <span class="more">View details</span>
       </button>
       <button class="card" data-cat="mobile" data-open="clayblock">
@@ -591,6 +599,10 @@ const PROJECTS={
     what:'An AI agent that handles salon bookings over WhatsApp. Customers message the salon the way they always have, and the agent takes the conversation from first message to confirmed appointment.',
     did:['Built the Node.js service that receives WhatsApp messages and sends the replies.','Used the Claude API to understand what each customer is asking for and to hold the conversation.','Automated scheduling and client messaging so staff no longer answer every booking by hand.'],
     stack:['Node.js','Claude API','WhatsApp','Webhooks']},
+  tradesops:{title:'Trades Ops Agent',role:'Independent build, in progress, 2026',
+    what:'An AI operations system for small trades contractors, built in stages and tested by attacking it. It runs entirely on made-up data.',
+    did:['Built the first stage, lead intake.','Building a red-team harness that runs attacks against the agent and records what gets through.','Fixing each weakness with the smallest change, then attacking again.','Logging design decisions and test results for a written case study.'],
+    stack:['Claude','Claude Code','AI agents','Red teaming']},
   khana:{title:'Khana AI',role:'Solo build, on the App Store',
     what:'An AI-powered calorie tracker built for South Asian cuisine, covering the everyday dishes that mainstream trackers barely handle. It is my most complete product.',
     did:['Designed and built the whole app alone, from concept to launch.','Integrated the Claude API for the AI features and RevenueCat for subscriptions.','Worked through multiple App Store review rejections all the way to approval.'],
